@@ -1,3 +1,4 @@
+![Intelligent Target Finder Hero](intelligent-target-finder-hero.svg)
 # Modern Biopharma Intelligence Tool
 
 A powerful, modular Python-based backend for retrieving and enriching biomedical data. This tool integrates data from **OpenTargets**, **PubChem**, **UniProt**, and **RCSB PDB** to provide comprehensive intelligence on diseases and drug targets.
