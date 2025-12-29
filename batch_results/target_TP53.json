@@ -1,0 +1,135 @@
+{
+  "mode": "Target Search",
+  "query": "TP53",
+  "section_1_info": {
+    "symbol": "TP53",
+    "name": "TP53",
+    "id": "ENSG00000141510",
+    "alternative_names": [
+      "Cellular tumor antigen p53",
+      "TP53",
+      "P53",
+      "p53",
+      "LFS1",
+      "Antigen NY-CO-13",
+      "Phosphoprotein p53",
+      "Tumor suppressor p53",
+      "Li-Fraumeni syndrome",
+      "BCC7",
+      "BMFS5",
+      "LFS1",
+      "P53",
+      "TRP53",
+      "cellular tumor antigen p53",
+      "antigen NY-CO-13",
+      "mutant tumor protein 53",
+      "phosphoprotein p53",
+      "transformation-related protein 53",
+      "tumor protein 53",
+      "tumor supressor p53",
+      "TP53"
+    ]
+  },
+  "section_2_summary": [
+    {
+      "disease": "Li-Fraumeni syndrome",
+      "score": "87.6%"
+    },
+    {
+      "disease": "hepatocellular carcinoma",
+      "score": "79.6%"
+    },
+    {
+      "disease": "head and neck squamous cell carcinoma",
+      "score": "77.7%"
+    }
+  ],
+  "section_3_details": {
+    "structures": {
+      "type": "target",
+      "symbol": "TP53",
+      "gene": "TP53",
+      "uniprot_id": "P04637",
+      "pdb_count": 298,
+      "structures": [
+        {
+          "id": "1GZH",
+          "title": "Crystal structure of the BRCT domains of human 53BP1 bound to the p53 tumor supressor",
+          "method": "X-RAY DIFFRACTION",
+          "resolution": 2.6
+        },
+        {
+          "id": "1A1U",
+          "title": "SOLUTION STRUCTURE DETERMINATION OF A P53 MUTANT DIMERIZATION DOMAIN, NMR, MINIMIZED AVERAGE STRUCTURE",
+          "method": "SOLUTION NMR",
+          "resolution": -1
+        }
+      ],
+      "sequences": {
+        "uniprot": "MEEPQSDPSVEPPLSQETFSDLWKLLPENNVLSPLPSQAMDDLMLSPDDIEQWFTEDPGPDEAPRMPEAAPPVAPAPAAPTPAAPAPAPSWPLSSSVPSQKTYQGSYGFRLGFLHSGTAKSVTCTYSPALNKMFCQLAKTCPVQLWVDSTPPPGTRVRAMAIYKQSQHMTEVVRRCPHHERCSDSDGLAPPQHLIRVEGNLRVEYLDDRNTFRHSVVVPYEPPEVGSDCTTIHYNYMCNSSCMGGMNRRPILTIITLEDSSGNLLGRNSFEVRVCACPGRDRRTEEENLRKKGEPHHELPPGSTKRALPNNTSSSPQPKKKPLDGEYFTLQIRGRERFEMFRELNEALELKDAQAGKEPGGSRAHSSHLKSKKGQSTSRHKKLMFKTEGPDSD",
+        "pdb": {
+          "1GZH": "SSVPSQKTYQGSYGFRLGFLHSGTAKSVTCTYSPALNKMFCQLAKTCPVQLWVDSTPPPGTRVRAMAIYKQSQHMTEVVRRCPHHERCSDSDGLAPPQHLIRVEGNLRVEYLDDRNTFRHSVVVPYEPPEVGSECTTIHYNYMCNSSCMGGMNRRPILTIITLEDSSGNLLGRNSFEVRVCACPGRDRRTEEENLRKK",
+          "1A1U": "DGEYFTLQIRGRERFEKIREYNEALELKDAQAGKE"
+        }
+      },
+      "alphafold_url": "https://alphafold.ebi.ac.uk/entry/P04637"
+    },
+    "known_drugs": [
+      {
+        "drug": "EPRENETAPOPT",
+        "smiles": "COCC1(CO)C(=O)C2CCN1CC2",
+        "phase": 3,
+        "mw": 199.25,
+        "logp": -0.34,
+        "hbd": 1,
+        "hba": 4,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      {
+        "drug": "IDASANUTLIN",
+        "smiles": "COc1cc(C(=O)O)ccc1NC(=O)[C@@H]1N[C@@H](CC(C)(C)C)[C@](C#N)(c2ccc(Cl)cc2F)[C@H]1c1cccc(Cl)c1F",
+        "phase": 3,
+        "mw": 616.49,
+        "logp": 6.94,
+        "hbd": 3,
+        "hba": 5,
+        "lipinski_violations": 2,
+        "pass_lipinski": false
+      },
+      {
+        "drug": "NAVTEMADLIN",
+        "smiles": "CC(C)[C@@H](CS(=O)(=O)C(C)C)N1C(=O)[C@@](C)(CC(=O)O)C[C@H](c2cccc(Cl)c2)[C@H]1c1ccc(Cl)cc1",
+        "phase": 3,
+        "mw": 568.56,
+        "logp": 6.38,
+        "hbd": 1,
+        "hba": 4,
+        "lipinski_violations": 2,
+        "pass_lipinski": false
+      },
+      {
+        "drug": "SIREMADLIN",
+        "smiles": "COc1ncc(-c2nc3c(n2C(C)C)[C@H](c2ccc(Cl)cc2)N(c2cc(Cl)cn(C)c2=O)C3=O)c(OC)n1.O=C(O)CCC(=O)O",
+        "phase": 2,
+        "mw": 673.51,
+        "logp": 4.63,
+        "hbd": 2,
+        "hba": 11,
+        "lipinski_violations": 2,
+        "pass_lipinski": false
+      },
+      {
+        "drug": "ALRIZOMADLIN",
+        "smiles": "CCN1[C@@H](C(=O)NC23CCC(C(=O)O)(CC2)CC3)[C@H](c2cccc(Cl)c2F)[C@]2(C(=O)Nc3cc(Cl)ccc32)C12CCCCC2",
+        "phase": 2,
+        "mw": 642.6,
+        "logp": 6.81,
+        "hbd": 3,
+        "hba": 4,
+        "lipinski_violations": 2,
+        "pass_lipinski": false
+      }
+    ]
+  }
+}

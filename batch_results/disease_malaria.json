@@ -1,0 +1,221 @@
+{
+  "mode": "Disease Search",
+  "query": "Malaria",
+  "section_1_info": {
+    "name": "malaria",
+    "id": "EFO_0001068",
+    "description": "Malaria is a serious and sometimes fatal disease caused by a parasite that commonly infects a certain type of mosquito which feeds on humans. Infection with malaria parasites may result in a wide variety of symptoms, ranging from absent or very mild symptoms to severe disease and even death. People who get malaria are typically very sick with high fevers, shaking chills, and flu-like illness. In general, malaria is a curable disease if diagnosed and treated promptly and correctly.Treatment depends on many factors including disease severity, the species of malaria parasite causing the infection and the part of the world in which the infection was acquired."
+  },
+  "section_2_summary": [
+    {
+      "symbol": "TLR9",
+      "name": "toll like receptor 9",
+      "overall_score": "58.6%"
+    },
+    {
+      "symbol": "TLR7",
+      "name": "toll like receptor 7",
+      "overall_score": "57.9%"
+    },
+    {
+      "symbol": "ABO",
+      "name": "ABO, alpha 1-3-N-acetylgalactosaminyltransferase and alpha 1-3-galactosyltransferase",
+      "overall_score": "44.4%"
+    }
+  ],
+  "section_3_details": {
+    "targets_details": {
+      "TLR9": {
+        "full_name": "toll like receptor 9",
+        "scores_breakdown": [
+          {
+            "id": "OpenTargets - Known Drug",
+            "score": "92.4%"
+          },
+          {
+            "id": "OpenTargets - Literature",
+            "score": "79.2%"
+          }
+        ],
+        "structures": {
+          "type": "target",
+          "symbol": "TLR9",
+          "gene": "TLR9",
+          "uniprot_id": "Q9NR96",
+          "pdb_count": 3,
+          "structures": [
+            {
+              "id": "8AR3",
+              "title": "Solution structure of TLR9 transmembrane and cytoplasmic juxtamembrane regions",
+              "method": "SOLUTION NMR",
+              "resolution": -1
+            },
+            {
+              "id": "9L48",
+              "title": "Crystal structure of HLA-C*12:02-RV9",
+              "method": "X-RAY DIFFRACTION",
+              "resolution": 1.9
+            }
+          ],
+          "sequences": {
+            "uniprot": "MGFCRSALHPLSLLVQAIMLAMTLALGTLPAFLPCELQPHGLVNCNWLFLKSVPHFSMAAPRGNVTSLSLSSNRIHHLHDSDFAHLPSLRHLNLKWNCPPVGLSPMHFPCHMTIEPSTFLAVPTLEELNLSYNNIMTVPALPKSLISLSLSHTNILMLDSASLAGLHALRFLFMDGNCYYKNPCRQALEVAPGALLGLGNLTHLSLKYNNLTVVPRNLPSSLEYLLLSYNRIVKLAPEDLANLTALRVLDVGGNCRRCDHAPNPCMECPRHFPQLHPDTFSHLSRLEGLVLKDSSLSWLNASWFRGLGNLRVLDLSENFLYKCITKTKAFQGLTQLRKLNLSFNYQKRVSFAHLSLAPSFGSLVALKELDMHGIFFRSLDETTLRPLARLPMLQTLRLQMNFINQAQLGIFRAFPGLRYVDLSDNRISGASELTATMGEADGGEKVWLQPGDLAPAPVDTPSSEDFRPNCSTLNFTLDLSRNNLVTVQPEMFAQLSHLQCLRLSHNCISQAVNGSQFLPLTGLQVLDLSHNKLDLYHEHSFTELPRLEALDLSYNSQPFGMQGVGHNFSFVAHLRTLRHLSLAHNNIHSQVSQQLCSTSLRALDFSGNALGHMWAEGDLYLHFFQGLSGLIWLDLSQNRLHTLLPQTLRNLPKSLQVLRLRDNYLAFFKWWSLHFLPKLEVLDLAGNQLKALTNGSLPAGTRLRRLDVSCNSISFVAPGFFSKAKELRELNLSANALKTVDHSWFGPLASALQILDVSANPLHCACGAAFMDFLLEVQAAVPGLPSRVKCGSPGQLQGLSIFAQDLRLCLDEALSWDCFALSLLAVALGLGVPMLHHLCGWDLWYCFHLCLAWLPWRGRQSGRDEDALPYDAFVVFDKTQSAVADWVYNELRGQLEECRGRWALRLCLEERDWLPGKTLFENLWASVYGSRKTLFVLAHTDRVSGLLRASFLLAQQRLLEDRKDVVVLVILSPDGRRSRYVRLRQRLCRQSVLLWPHQPSGQRSFWAQLGMALTRDNHHFYNRNFCQGPTAE",
+            "pdb": {
+              "8AR3": "MEALSWDCFALSLLAVALGLGVPMLHHLCGWDLWYCFHLCLAWLPWRGRQ",
+              "9L48": "RAFPGLRYV"
+            }
+          },
+          "alphafold_url": "https://alphafold.ebi.ac.uk/entry/Q9NR96"
+        },
+        "drugs": [
+          {
+            "drug": "HYDROXYCHLOROQUINE",
+            "smiles": "CCN(CCO)CCCC(C)Nc1ccnc2cc(Cl)ccc12",
+            "phase": 4,
+            "mw": 335.88,
+            "logp": 3.78,
+            "hbd": 2,
+            "hba": 4,
+            "lipinski_violations": 0,
+            "pass_lipinski": true
+          },
+          {
+            "drug": "HYDROXYCHLOROQUINE SULFATE",
+            "smiles": "CCN(CCO)CCCC(C)Nc1ccnc2cc(Cl)ccc12",
+            "phase": 4,
+            "mw": 335.88,
+            "logp": 3.78,
+            "hbd": 2,
+            "hba": 4,
+            "lipinski_violations": 0,
+            "pass_lipinski": true
+          },
+          {
+            "drug": "AGATOLIMOD SODIUM",
+            "smiles": "Cc1cn([C@H]2C[C@H](OP(O)(=S)OC[C@H]3O[C@@H](n4cc(C)c(=O)[nH]c4=O)C[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4cnc5c(=O)[nH]c(N)nc54)C[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4ccc(N)nc4=O)C[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4cc(C)c(=O)[nH]c4=O)C[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4cnc5c(=O)[nH]c(N)nc54)C[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4cc(C)c(=O)[nH]c4=O)C[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4cc(C)c(=O)[nH]c4=O)C[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4cc(C)c(=O)[nH]c4=O)C[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4cc(C)c(=O)[nH]c4=O)C[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4cnc5c(=O)[nH]c(N)nc54)C[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4ccc(N)nc4=O)C[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4cc(C)c(=O)[nH]c4=O)C[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4cnc5c(=O)[nH]c(N)nc54)C[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4cc(C)c(=O)[nH]c4=O)C[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4cc(C)c(=O)[nH]c4=O)C[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4cc(C)c(=O)[nH]c4=O)C[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4cc(C)c(=O)[nH]c4=O)C[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4cnc5c(=O)[nH]c(N)nc54)C[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4ccc(N)nc4=O)C[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4cc(C)c(=O)[nH]c4=O)C[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4cnc5c(=O)[nH]c(N)nc54)C[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4ccc(N)nc4=O)C[C@@H]3OP(O)(=S)OC[C@H]3O[C@@H](n4cc(C)c(=O)[nH]c4=O)C[C@@H]3O)[C@@H](CO)O2)c(=O)[nH]c1=O",
+            "phase": 3,
+            "mw": 7698.32,
+            "logp": -7.86,
+            "hbd": 55,
+            "hba": 183,
+            "lipinski_violations": 3,
+            "pass_lipinski": false
+          }
+        ]
+      },
+      "TLR7": {
+        "full_name": "toll like receptor 7",
+        "scores_breakdown": [
+          {
+            "id": "OpenTargets - Known Drug",
+            "score": "92.0%"
+          },
+          {
+            "id": "OpenTargets - Literature",
+            "score": "65.5%"
+          }
+        ],
+        "structures": {
+          "type": "target",
+          "symbol": "TLR7",
+          "gene": "TLR7",
+          "uniprot_id": "Q9NYK1",
+          "pdb_count": 1,
+          "structures": [
+            {
+              "id": "7CYN",
+              "title": "Cryo-EM structure of human TLR7 in complex with UNC93B1",
+              "method": "ELECTRON MICROSCOPY",
+              "resolution": 4.2
+            }
+          ],
+          "sequences": {
+            "uniprot": "MVFPMWTLKRQILILFNIILISKLLGARWFPKTLPCDVTLDVPKNHVIVDCTDKHLTEIPGGIPTNTTNLTLTINHIPDISPASFHRLDHLVEIDFRCNCVPIPLGSKNNMCIKRLQIKPRSFSGLTYLKSLYLDGNQLLEIPQGLPPSLQLLSLEANNIFSIRKENLTELANIEILYLGQNCYYRNPCYVSYSIEKDAFLNLTKLKVLSLKDNNVTAVPTVLPSTLTELYLYNNMIAKIQEDDFNNLNQLQILDLSGNCPRCYNAPFPCAPCKNNSPLQIPVNAFDALTELKVLRLHSNSLQHVPPRWFKNINKLQELDLSQNFLAKEIGDAKFLHFLPSLIQLDLSFNFELQVYRASMNLSQAFSSLKSLKILRIRGYVFKELKSFNLSPLHNLQNLEVLDLGTNFIKIANLSMFKQFKRLKVIDLSVNKISPSGDSSEVGFCSNARTSVESYEPQVLEQLHYFRYDKYARSCRFKNKEASFMSVNESCYKYGQTLDLSKNSIFFVKSSDFQHLSFLKCLNLSGNLISQTLNGSEFQPLAELRYLDFSNNRLDLLHSTAFEELHKLEVLDISSNSHYFQSEGITHMLNFTKNLKVLQKLMMNDNDISSSTSRTMESESLRTLEFRGNHLDVLWREGDNRYLQLFKNLLKLEELDISKNSLSFLPSGVFDGMPPNLKNLSLAKNGLKSFSWKKLQCLKNLETLDLSHNQLTTVPERLSNCSRSLKNLILKNNQIRSLTKYFLQDAFQLRYLDLSSNKIQMIQKTSFPENVLNNLKMLLLHHNRFLCTCDAVWFVWWVNHTEVTIPYLATDVTCVGPGAHKGQSVISLDLYTCELDLTNLILFSLSISVSLFLMVMMTASHLYFWDVWYIYHFCKAKIKGYQRLISPDCCYDAFIVYDTKDPAVTEWVLAELVAKLEDPREKHFNLCLEERDWLPGQPVLENLSQSIQLSKKTVFVMTDKYAKTENFKIAFYLSHQRLMDEKVDVIILIFLEKPFQKSKFLQLRKRLCGSSVLEWPTNPQAHPYFWQCLKNALATDNHVAYSQVFKETV",
+            "pdb": {
+              "7CYN": "MVFPMWTLKRQILILFNIILISKLLGARWFPKTLPCDVTLDVPKNHVIVDCTDKHLTEIPGGIPTNTTNLTLTINHIPDISPASFHRLDHLVEIDFRCNCVPIPLGSKNNMCIKRLQIKPRSFSGLTYLKSLYLDGNQLLEIPQGLPPSLQLLSLEANNIFSIRKENLTELANIEILYLGQNCYYRNPCYVSYSIEKDAFLNLTKLKVLSLKDNNVTAVPTVLPSTLTELYLYNNMIAKIQEDDFNNLNQLQILDLSGNCPRCYNAPFPCAPCKNNSPLQIPVNAFDALTELKVLRLHSNSLQHVPPRWFKNINKLQELDLSQNFLAKEIGDAKFLHFLPSLIQLDLSFNFELQVYRASMNLSQAFSSLKSLKILRIRGYVFKELKSFNLSPLHNLQNLEVLDLGTNFIKIANLSMFKQFKRLKVIDLSVNKISPSGDSSEVGFCSNARTSVESYEPQVLEQLHYFRYDKYARSCRFKNKEASFMSVNESCYKYGQTLDLSKNSIFFVKSSDFQHLSFLKCLNLSGNLISQTLNGSEFQPLAELRYLDFSNNRLDLLHSTAFEELHKLEVLDISSNSHYFQSEGITHMLNFTKNLKVLQKLMMNDNDISSSTSRTMESESLRTLEFRGNHLDVLWREGDNRYLQLFKNLLKLEELDISKNSLSFLPSGVFDGMPPNLKNLSLAKNGLKSFSWKKLQCLKNLETLDLSHNQLTTVPERLSNCSRSLKNLILKNNQIRSLTKYFLQDAFQLRYLDLSSNKIQMIQKTSFPENVLNNLKMLLLHHNRFLCTCDAVWFVWWVNHTEVTIPYLATDVTCVGPGAHKGQSVISLDLYTCELDLTNLILFSLSISVSLFLMVMMTASHLYFWDVWYIYHFCKAKIKGYQRLISPDCCYDAFIVYDTKDPAVTEWVLAELVAKLEDPREKHFNLCLEERDWLPGQPVLENLSQSIQLSKKTVFVMTDKYAKTENFKIAFYLSHQRLMDEKVDVIILIFLEKPFQKSKFLQLRKRLCGSSVLEWPTNPQAHPYFWQCLKNALATDNHVAYSQVFKETV"
+            }
+          },
+          "alphafold_url": "https://alphafold.ebi.ac.uk/entry/Q9NYK1"
+        },
+        "drugs": [
+          {
+            "drug": "HYDROXYCHLOROQUINE SULFATE",
+            "smiles": "CCN(CCO)CCCC(C)Nc1ccnc2cc(Cl)ccc12",
+            "phase": 4,
+            "mw": 335.88,
+            "logp": 3.78,
+            "hbd": 2,
+            "hba": 4,
+            "lipinski_violations": 0,
+            "pass_lipinski": true
+          },
+          {
+            "drug": "IMIQUIMOD",
+            "smiles": "CC(C)Cn1cnc2c(N)nc3ccccc3c21",
+            "phase": 4,
+            "mw": 240.31,
+            "logp": 2.82,
+            "hbd": 1,
+            "hba": 4,
+            "lipinski_violations": 0,
+            "pass_lipinski": true
+          },
+          {
+            "drug": "HYDROXYCHLOROQUINE",
+            "smiles": "CCN(CCO)CCCC(C)Nc1ccnc2cc(Cl)ccc12",
+            "phase": 4,
+            "mw": 335.88,
+            "logp": 3.78,
+            "hbd": 2,
+            "hba": 4,
+            "lipinski_violations": 0,
+            "pass_lipinski": true
+          }
+        ]
+      },
+      "ABO": {
+        "full_name": "ABO, alpha 1-3-N-acetylgalactosaminyltransferase and alpha 1-3-galactosyltransferase",
+        "scores_breakdown": [
+          {
+            "id": "OpenTargets - Genetic Association",
+            "score": "70.1%"
+          },
+          {
+            "id": "OpenTargets - Literature",
+            "score": "58.1%"
+          }
+        ],
+        "structures": {
+          "type": "target",
+          "symbol": "ABO",
+          "gene": "ABO",
+          "uniprot_id": "P16442",
+          "pdb_count": 151,
+          "structures": [
+            {
+              "id": "1LZJ",
+              "title": "Glycosyltransferase B + UDP + H antigen acceptor",
+              "method": "X-RAY DIFFRACTION",
+              "resolution": 1.32
+            },
+            {
+              "id": "1LZI",
+              "title": "Glycosyltransferase A + UDP + H antigen acceptor",
+              "method": "X-RAY DIFFRACTION",
+              "resolution": 1.35
+            }
+          ],
+          "sequences": {
+            "uniprot": "MAEVLRTLAGKPKCHALRPMILFLIMLVLVLFGYGVLSPRSLMPGSLERGFCMAVREPDHLQRVSLPRMVYPQPKVLTPCRKDVLVVTPWLAPIVWEGTFNIDILNEQFRLQNTTIGLTVFAIKKYVAFLKLFLETAEKHFMVGHRVHYYVFTDQPAAVPRVTLGTGRQLSVLEVRAYKRWQDVSMRRMEMISDFCERRFLSEVDYLVCVDVDMEFRDHVGVEILTPLFGTLHPGFYGSSREAFTYERRPQSQAYIPKDEGDFYYLGGFFGGSVQEVQRLTRACHQAMMVDQANGIEAVWHDESHLNKYLLRHKPTKVLSPEYLWDQQLLGWPAVLRKLRFTAVPKNHQAVRNP",
+            "pdb": {
+              "1LZJ": "MVSLPRMVYPQPKVLTPCRKDVLVVTPWLAPIVWEGTFNIDILNEQFRLQNTTIGLTVFAIKKYVAFLKLFLETAEKHFMVGHRVHYYVFTDQPAAVPRVTLGTGRQLSVLEVGAYKRWQDVSMRRMEMISDFCERRFLSEVDYLVCVDVDMEFRDHVGVEILTPLFGTLHPSFYGSSREAFTYERRPQSQAYIPKDEGDFYYMGAFFGGSVQEVQRLTRACHQAMMVDQANGIEAVWHDESHLNKYLLRHKPTKVLSPEYLWDQQLLGWPAVLRKLRFTAVPKNHQAVRNP",
+              "1LZI": "MVSLPRMVYPQPKVLTPCRKDVLVVTPWLAPIVWEGTFNIDILNEQFRLQNTTIGLTVFAIKKYVAFLKLFLETAEKHFMVGHRVHYYVFTDQPAAVPRVTLGTGRQLSVLEVRAYKRWQDVSMRRMEMISDFCERRFLSEVDYLVCVDVDMEFRDHVGVEILTPLFGTLHPGFYGSSREAFTYERRPQSQAYIPKDEGDFYYLGGFFGGSVQEVQRLTRACHQAMMVDQANGIEAVWHDESHLNKYLLRHKPTKVLSPEYLWDQQLLGWPAVLRKLRFTAVPKNHQAVRNP"
+            }
+          },
+          "alphafold_url": "https://alphafold.ebi.ac.uk/entry/P16442"
+        },
+        "drugs": []
+      }
+    },
+    "disease_pharmacology": []
+  }
+}

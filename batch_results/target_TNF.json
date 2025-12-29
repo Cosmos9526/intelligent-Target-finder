@@ -1,0 +1,95 @@
+{
+  "mode": "Target Search",
+  "query": "TNF",
+  "section_1_info": {
+    "symbol": "TNF",
+    "name": "TNF",
+    "id": "ENSG00000232810",
+    "alternative_names": [
+      "Tumor necrosis factor",
+      "Tumor necrosis factor, membrane form",
+      "Intracellular domain 1",
+      "Intracellular domain 2",
+      "C-domain 1",
+      "C-domain 2",
+      "Tumor necrosis factor, soluble form",
+      "TNF",
+      "TNFA",
+      "TNFSF2",
+      "TNF-a",
+      "NTF",
+      "ICD1",
+      "ICD2",
+      "TNFSF2",
+      "DIF",
+      "TNF-alpha",
+      "Cachectin",
+      "TNF-alpha",
+      "Tumor necrosis factor ligand superfamily member 2",
+      "N-terminal fragment",
+      "TNF superfamily, member 2",
+      "DIF",
+      "IMD127",
+      "TNF-alpha",
+      "TNFA",
+      "TNFSF2",
+      "TNLG1F",
+      "tumor necrosis factor",
+      "APC1 protein",
+      "TNF, macrophage-derived",
+      "TNF, monocyte-derived",
+      "TNF-a",
+      "tumor necrosis factor ligand 1F",
+      "tumor necrosis factor ligand superfamily member 2",
+      "tumor necrosis factor-alpha",
+      "tumor necrotic factor alpha",
+      "TNF"
+    ]
+  },
+  "section_2_summary": [
+    {
+      "disease": "psoriatic arthritis",
+      "score": "70.4%"
+    },
+    {
+      "disease": "psoriasis",
+      "score": "63.9%"
+    },
+    {
+      "disease": "ulcerative colitis",
+      "score": "63.8%"
+    }
+  ],
+  "section_3_details": {
+    "structures": {
+      "type": "target",
+      "symbol": "TNF",
+      "gene": "TNF",
+      "uniprot_id": "P01375",
+      "pdb_count": 50,
+      "structures": [
+        {
+          "id": "2E7A",
+          "title": "TNF Receptor Subtype One-selective TNF Mutant with Antagonistic Activity",
+          "method": "X-RAY DIFFRACTION",
+          "resolution": 1.8
+        },
+        {
+          "id": "1A8M",
+          "title": "TUMOR NECROSIS FACTOR ALPHA, R31D MUTANT",
+          "method": "X-RAY DIFFRACTION",
+          "resolution": 2.3
+        }
+      ],
+      "sequences": {
+        "uniprot": "MSTESMIRDVELAEEALPKKTGGPQGSRRCLFLSLFSFLIVAGATTLFCLLHFGVIGPQREEFPRDLSLISPLAQAVRSSSRTPSDKPVAHVVANPQAEGQLQWLNRRANALLANGVELRDNQLVVPSEGLYLIYSQVLFKGQGCPSTHVLLTHTISRIAVSYQTKVNLLSAIKSPCQRETPEGAEAKPWYEPIYLGGVFQLEKGDRLSAEINRPDYLDFAESGQVYFGIIAL",
+        "pdb": {
+          "2E7A": "VRSSSRTPSDMPVAHVVANPQAEGQLQWLNRRANALLANGVELRDNQLVVPSEGLYLIYSQVLFSGQGCPSTHVLLTHTISRISTTHNQPVNLLSAIRSPCQRETPEGAEANPWYEPIYLGGVFQLEPGDRLSAEINRPDYLDFAESGQVYFGIIAL",
+          "1A8M": "VRSSSRTPSDKPVAHVVANPQAEGQLQWLNDRANALLANGVELRDNQLVVPSEGLYLIYSQVLFKGQGCPSTHVLLTHTISRIAVSYQTKVNLLSAIKSPCQRETPEGAEAKPWYEPIYLGGVFQLEKGDRLSAEINRPDYLDFAESGQVYFGIIAL"
+        }
+      },
+      "alphafold_url": "https://alphafold.ebi.ac.uk/entry/P01375"
+    },
+    "known_drugs": []
+  }
+}

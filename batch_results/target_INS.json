@@ -1,0 +1,72 @@
+{
+  "mode": "Target Search",
+  "query": "INS",
+  "section_1_info": {
+    "symbol": "INS",
+    "name": "INS",
+    "id": "ENSG00000254647",
+    "alternative_names": [
+      "Insulin",
+      "Insulin B chain",
+      "Insulin A chain",
+      "INS",
+      "IDDM",
+      "IDDM1",
+      "IDDM2",
+      "ILPR",
+      "IRDN",
+      "MODY10",
+      "PNDM4",
+      "insulin",
+      "preproinsulin",
+      "proinsulin",
+      "INS"
+    ]
+  },
+  "section_2_summary": [
+    {
+      "disease": "diabetes mellitus, permanent neonatal 4",
+      "score": "78.4%"
+    },
+    {
+      "disease": "MODY",
+      "score": "75.0%"
+    },
+    {
+      "disease": "hyperproinsulinemia",
+      "score": "74.2%"
+    }
+  ],
+  "section_3_details": {
+    "structures": {
+      "type": "target",
+      "symbol": "INS",
+      "gene": "INS",
+      "uniprot_id": "P01308",
+      "pdb_count": 380,
+      "structures": [
+        {
+          "id": "1EFE",
+          "title": "AN ACTIVE MINI-PROINSULIN, M2PI",
+          "method": "SOLUTION NMR",
+          "resolution": -1
+        },
+        {
+          "id": "1BEN",
+          "title": "INSULIN COMPLEXED WITH 4-HYDROXYBENZAMIDE",
+          "method": "X-RAY DIFFRACTION",
+          "resolution": 1.4
+        }
+      ],
+      "sequences": {
+        "uniprot": "MALWMRLLPLLALLALWGPDPAAAFVNQHLCGSHLVEALYLVCGERGFFYTPKTRREAEDLQVGQVELGGGPGAGSLQPLALEGSLQKRGIVEQCCTSICSLYQLENYCN",
+        "pdb": {
+          "1EFE": "FVNQHLCGSHLVEALYLVCGERGFFYTPKTRRYPGDVKRGIVEQCCTSICSLYQLENYCN",
+          "1BEN": "GIVEQCCTSICSLYQLENYCN"
+        }
+      },
+      "alphafold_url": "https://alphafold.ebi.ac.uk/entry/P01308"
+    },
+    "known_drugs": []
+  }
+}

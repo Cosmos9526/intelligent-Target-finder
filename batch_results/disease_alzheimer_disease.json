@@ -1,0 +1,251 @@
+{
+  "mode": "Disease Search",
+  "query": "Alzheimer disease",
+  "section_1_info": {
+    "name": "Alzheimer disease",
+    "id": "MONDO_0004975",
+    "description": "A progressive, neurodegenerative disease characterized by loss of function and death of nerve cells in several areas of the brain leading to loss of cognitive function such as memory and language."
+  },
+  "section_2_summary": [
+    {
+      "symbol": "PSEN1",
+      "name": "presenilin 1",
+      "overall_score": "86.7%"
+    },
+    {
+      "symbol": "APP",
+      "name": "amyloid beta precursor protein",
+      "overall_score": "85.4%"
+    },
+    {
+      "symbol": "PSEN2",
+      "name": "presenilin 2",
+      "overall_score": "81.7%"
+    }
+  ],
+  "section_3_details": {
+    "targets_details": {
+      "PSEN1": {
+        "full_name": "presenilin 1",
+        "scores_breakdown": [
+          {
+            "id": "OpenTargets - Literature",
+            "score": "97.1%"
+          },
+          {
+            "id": "OpenTargets - Genetic Association",
+            "score": "95.4%"
+          }
+        ],
+        "structures": {
+          "type": "target",
+          "symbol": "PSEN1",
+          "gene": "PSEN1",
+          "uniprot_id": "P49768",
+          "pdb_count": 27,
+          "structures": [
+            {
+              "id": "5A63",
+              "title": "Cryo-EM structure of the human gamma-secretase complex at 3.4 angstrom resolution.",
+              "method": "ELECTRON MICROSCOPY",
+              "resolution": 3.4
+            },
+            {
+              "id": "5FN4",
+              "title": "Cryo-EM structure of gamma secretase in class 2 of the apo- state ensemble",
+              "method": "ELECTRON MICROSCOPY",
+              "resolution": 4.0
+            }
+          ],
+          "sequences": {
+            "uniprot": "MTELPAPLSYFQNAQMSEDNHLSNTVRSQNDNRERQEHNDRRSLGHPEPLSNGRPQGNSRQVVEQDEEEDEELTLKYGAKHVIMLFVPVTLCMVVVVATIKSVSFYTRKDGQLIYTPFTEDTETVGQRALHSILNAAIMISVIVVMTILLVVLYKYRCYKVIHAWLIISSLLLLFFFSFIYLGEVFKTYNVAVDYITVALLIWNFGVVGMISIHWKGPLRLQQAYLIMISALMALVFIKYLPEWTAWLILAVISVYDLVAVLCPKGPLRMLVETAQERNETLFPALIYSSTMVWLVNMAEGDPEAQRRVSKNSKYNAESTERESQDTVAENDDGGFSEEWEAQRDSHLGPHRSTPESRAAVQELSSSILAGEDPEERGVKLGLGDFIFYSVLVGKASATASGDWNTTIACFVAILIGLCLTLLLLAIFKKALPALPISITFGLVFYFATDYLVQPFMDQLAFHQFYI",
+            "pdb": {
+              "5A63": "MTELPAPLSYFQNAQMSEDNHLSNTVRSQNDNRERQEHNDRRSLGHPEPLSNGRPQGNSRQVVEQDEEEDEELTLKYGAKHVIMLFVPVTLCMVVVVATIKSVSFYTRKDGQLIYTPFTEDTETVGQRALHSILNAAIMISVIVVMTILLVVLYKYRCYKVIHAWLIISSLLLLFFFSFIYLGEVFKTYNVAVDYITVALLIWNFGVVGMISIHWKGPLRLQQAYLIMISALMALVFIKYLPEWTAWLILAVISVYDLVAVLCPKGPLRMLVETAQERNETLFPALIYSSTMVWLVNMAEGDPEAQRRVSKNSKYNAESTERESQDTVAENDDGGFSEEWEAQRDSHLGPHRSTPESRAAVQELSSSILAGEDPEERGVKLGLGDFIFYSVLVGKASATASGDWNTTIACFVAILIGLCLTLLLLAIFKKALPALPISITFGLVFYFATDYLVQPFMDQLAFHQFYI",
+              "5FN4": "MTELPAPLSYFQNAQMSEDNHLSNTVRSQNDNRERQEHNDRRSLGHPEPLSNGRPQGNSRQVVEQDEEEDEELTLKYGAKHVIMLFVPVTLCMVVVVATIKSVSFYTRKDGQLIYTPFTEDTETVGQRALHSILNAAIMISVIVVMTILLVVLYKYRCYKVIHAWLIISSLLLLFFFSFIYLGEVFKTYNVAVDYITVALLIWNFGVVGMISIHWKGPLRLQQAYLIMISALMALVFIKYLPEWTAWLILAVISVYDLVAVLCPKGPLRMLVETAQERNETLFPALIYSSTMVWLVNMAEGDPEAQRRVSKNSKYNAESTERESQDTVAENDDGGFSEEWEAQRDSHLGPHRSTPESRAAVQELSSSILAGEDPEERGVKLGLGDFIFYSVLVGKASATASGDWNTTIACFVAILIGLCLTLLLLAIFKKALPALPISITFGLVFYFATDYLVQPFMDQLAFHQFYI"
+            }
+          },
+          "alphafold_url": "https://alphafold.ebi.ac.uk/entry/P49768"
+        },
+        "drugs": [
+          {
+            "drug": "NIROGACESTAT",
+            "smiles": "Br.Br.CCC[C@H](N[C@H]1CCc2cc(F)cc(F)c2C1)C(=O)Nc1cn(C(C)(C)CNCC(C)(C)C)cn1",
+            "phase": 4,
+            "mw": 651.48,
+            "logp": 5.94,
+            "hbd": 3,
+            "hba": 5,
+            "lipinski_violations": 2,
+            "pass_lipinski": false
+          },
+          {
+            "drug": "TARENFLURBIL",
+            "smiles": "C[C@@H](C(=O)O)c1ccc(-c2ccccc2)c(F)c1",
+            "phase": 3,
+            "mw": 244.26,
+            "logp": 3.68,
+            "hbd": 1,
+            "hba": 1,
+            "lipinski_violations": 0,
+            "pass_lipinski": true
+          },
+          {
+            "drug": "SEMAGACESTAT",
+            "smiles": "CC(C)[C@H](O)C(=O)N[C@@H](C)C(=O)N[C@H]1C(=O)N(C)CCc2ccccc21",
+            "phase": 3,
+            "mw": 361.44,
+            "logp": 0.38,
+            "hbd": 3,
+            "hba": 4,
+            "lipinski_violations": 0,
+            "pass_lipinski": true
+          }
+        ]
+      },
+      "APP": {
+        "full_name": "amyloid beta precursor protein",
+        "scores_breakdown": [
+          {
+            "id": "OpenTargets - Literature",
+            "score": "99.5%"
+          },
+          {
+            "id": "OpenTargets - Genetic Association",
+            "score": "92.1%"
+          }
+        ],
+        "structures": {
+          "type": "target",
+          "symbol": "APP",
+          "gene": "APP",
+          "uniprot_id": "P05067",
+          "pdb_count": 243,
+          "structures": [
+            {
+              "id": "1AAP",
+              "title": "X-RAY CRYSTAL STRUCTURE OF THE PROTEASE INHIBITOR DOMAIN OF ALZHEIMER'S AMYLOID BETA-PROTEIN PRECURSOR",
+              "method": "X-RAY DIFFRACTION",
+              "resolution": 1.5
+            },
+            {
+              "id": "1BA6",
+              "title": "SOLUTION STRUCTURE OF THE METHIONINE-OXIDIZED AMYLOID BETA-PEPTIDE (1-40). DOES OXIDATION AFFECT CONFORMATIONAL SWITCHING? NMR, 10 STRUCTURES",
+              "method": "SOLUTION NMR",
+              "resolution": -1
+            }
+          ],
+          "sequences": {
+            "uniprot": "MLPGLALLLLAAWTARALEVPTDGNAGLLAEPQIAMFCGRLNMHMNVQNGKWDSDPSGTKTCIDTKEGILQYCQEVYPELQITNVVEANQPVTIQNWCKRGRKQCKTHPHFVIPYRCLVGEFVSDALLVPDKCKFLHQERMDVCETHLHWHTVAKETCSEKSTNLHDYGMLLPCGIDKFRGVEFVCCPLAEESDNVDSADAEEDDSDVWWGGADTDYADGSEDKVVEVAEEEEVAEVEEEEADDDEDDEDGDEVEEEAEEPYEEATERTTSIATTTTTTTESVEEVVREVCSEQAETGPCRAMISRWYFDVTEGKCAPFFYGGCGGNRNNFDTEEYCMAVCGSAMSQSLLKTTQEPLARDPVKLPTTAASTPDAVDKYLETPGDENEHAHFQKAKERLEAKHRERMSQVMREWEEAERQAKNLPKADKKAVIQHFQEKVESLEQEAANERQQLVETHMARVEAMLNDRRRLALENYITALQAVPPRPRHVFNMLKKYVRAEQKDRQHTLKHFEHVRMVDPKKAAQIRSQVMTHLRVIYERMNQSLSLLYNVPAVAEEIQDEVDELLQKEQNYSDDVLANMISEPRISYGNDALMPSLTETKTTVELLPVNGEFSLDDLQPWHSFGADSVPANTENEVEPVDARPAADRGLTTRPGSGLTNIKTEEISEVKMDAEFRHDSGYEVHHQKLVFFAEDVGSNKGAIIGLMVGGVVIATVIVITLVMLKKKQYTSIHHGVVEVDAAVTPEERHLSKMQQNGYENPTYKFFEQMQN",
+            "pdb": {
+              "1AAP": "VREVCSEQAETGPCRAMISRWYFDVTEGKCAPFFYGGCGGNRNNFDTEEYCMAVCGSA",
+              "1BA6": "DAEFRHDSGYEVHHQKLVFFAEDVGSNKGAIIGL(SME)VGGVV"
+            }
+          },
+          "alphafold_url": "https://alphafold.ebi.ac.uk/entry/P05067"
+        },
+        "drugs": [
+          {
+            "drug": "TRAMIPROSATE",
+            "smiles": "NCCCS(=O)(=O)O",
+            "phase": 3,
+            "mw": 139.18,
+            "logp": -0.78,
+            "hbd": 2,
+            "hba": 3,
+            "lipinski_violations": 0,
+            "pass_lipinski": true
+          },
+          {
+            "drug": "VALILTRAMIPROSATE",
+            "smiles": "CC(C)[C@H](N)C(=O)NCCCS(=O)(=O)O",
+            "phase": 3,
+            "mw": 238.31,
+            "logp": -0.64,
+            "hbd": 3,
+            "hba": 4,
+            "lipinski_violations": 0,
+            "pass_lipinski": true
+          }
+        ]
+      },
+      "PSEN2": {
+        "full_name": "presenilin 2",
+        "scores_breakdown": [
+          {
+            "id": "OpenTargets - Genetic Association",
+            "score": "90.9%"
+          },
+          {
+            "id": "OpenTargets - Genetic Literature",
+            "score": "77.2%"
+          }
+        ],
+        "structures": {
+          "type": "target",
+          "symbol": "PSEN2",
+          "gene": "PSEN2",
+          "uniprot_id": "P49810",
+          "pdb_count": 2,
+          "structures": [
+            {
+              "id": "7Y5X",
+              "title": "CryoEM structure of PS2-containing gamma-secretase treated with MRK-560",
+              "method": "ELECTRON MICROSCOPY",
+              "resolution": 3.0
+            },
+            {
+              "id": "7Y5Z",
+              "title": "CryoEM structure of human PS2-containing gamma-secretase",
+              "method": "ELECTRON MICROSCOPY",
+              "resolution": 3.4
+            }
+          ],
+          "sequences": {
+            "uniprot": "MLTFMASDSEEEVCDERTSLMSAESPTPRSCQEGRQGPEDGENTAQWRSQENEEDGEEDPDRYVCSGVPGRPPGLEEELTLKYGAKHVIMLFVPVTLCMIVVVATIKSVRFYTEKNGQLIYTPFTEDTPSVGQRLLNSVLNTLIMISVIVVMTIFLVVLYKYRCYKFIHGWLIMSSLMLLFLFTYIYLGEVLKTYNVAMDYPTLLLTVWNFGAVGMVCIHWKGPLVLQQAYLIMISALMALVFIKYLPEWSAWVILGAISVYDLVAVLCPKGPLRMLVETAQERNEPIFPALIYSSAMVWTVGMAKLDPSSQGALQLPYDPEMEEDSYDSFGEPSYPEVFEPPLTGYPGEELEEEEERGVKLGLGDFIFYSVLVGKAAATGSGDWNTTLACFVAILIGLCLTLLLLAVFKKALPALPISITFGLIFYFSTDNLVRPFMDTLASHQLYI",
+            "pdb": {
+              "7Y5X": "MLTFMASDSEEEVCDERTSLMSAESPTPRSCQEGRQGPEDGENTAQWRSQENEEDGEEDPDRYVCSGVPGRPPGLEEELTLKYGAKHVIMLFVPVTLCMIVVVATIKSVRFYTEKNGQLIYTPFTEDTPSVGQRLLNSVLNTLIMISVIVVMTIFLVVLYKYRCYKFIHGWLIMSSLMLLFLFTYIYLGEVLKTYNVAMDYPTLLLTVWNFGAVGMVCIHWKGPLVLQQAYLIMISALMALVFIKYLPEWSAWVILGAISVYDLVAVLCPKGPLRMLVETAQERNEPIFPALIYSSAMVWTVGMAKLDPSSQGALQLPYDPEMEEDSYDSFGEPSYPEVFEPPLTGYPGEELEEEEERGVKLGLGDFIFYSVLVGKAAATGSGDWNTTLACFVAILIGLCLTLLLLAVFKKALPALPISITFGLIFYFSTDNLVRPFMDTLASHQLYI",
+              "7Y5Z": "MLTFMASDSEEEVCDERTSLMSAESPTPRSCQEGRQGPEDGENTAQWRSQENEEDGEEDPDRYVCSGVPGRPPGLEEELTLKYGAKHVIMLFVPVTLCMIVVVATIKSVRFYTEKNGQLIYTPFTEDTPSVGQRLLNSVLNTLIMISVIVVMTIFLVVLYKYRCYKFIHGWLIMSSLMLLFLFTYIYLGEVLKTYNVAMDYPTLLLTVWNFGAVGMVCIHWKGPLVLQQAYLIMISALMALVFIKYLPEWSAWVILGAISVYDLVAVLCPKGPLRMLVETAQERNEPIFPALIYSSAMVWTVGMAKLDPSSQGALQLPYDPEMEEDSYDSFGEPSYPEVFEPPLTGYPGEELEEEEERGVKLGLGDFIFYSVLVGKAAATGSGDWNTTLACFVAILIGLCLTLLLLAVFKKALPALPISITFGLIFYFSTDNLVRPFMDTLASHQLYI"
+            }
+          },
+          "alphafold_url": "https://alphafold.ebi.ac.uk/entry/P49810"
+        },
+        "drugs": [
+          {
+            "drug": "NIROGACESTAT",
+            "smiles": "Br.Br.CCC[C@H](N[C@H]1CCc2cc(F)cc(F)c2C1)C(=O)Nc1cn(C(C)(C)CNCC(C)(C)C)cn1",
+            "phase": 4,
+            "mw": 651.48,
+            "logp": 5.94,
+            "hbd": 3,
+            "hba": 5,
+            "lipinski_violations": 2,
+            "pass_lipinski": false
+          },
+          {
+            "drug": "TARENFLURBIL",
+            "smiles": "C[C@@H](C(=O)O)c1ccc(-c2ccccc2)c(F)c1",
+            "phase": 3,
+            "mw": 244.26,
+            "logp": 3.68,
+            "hbd": 1,
+            "hba": 1,
+            "lipinski_violations": 0,
+            "pass_lipinski": true
+          },
+          {
+            "drug": "SEMAGACESTAT",
+            "smiles": "CC(C)[C@H](O)C(=O)N[C@@H](C)C(=O)N[C@H]1C(=O)N(C)CCc2ccccc21",
+            "phase": 3,
+            "mw": 361.44,
+            "logp": 0.38,
+            "hbd": 3,
+            "hba": 4,
+            "lipinski_violations": 0,
+            "pass_lipinski": true
+          }
+        ]
+      }
+    },
+    "disease_pharmacology": []
+  }
+}
