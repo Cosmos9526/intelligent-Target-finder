@@ -1,0 +1,1133 @@
+{
+  "small_molecules": [
+    {
+      "drug": "PANULISIB",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "Cn1/c(=N\\C#N)n(-c2ccc(C(C)(C)C#N)nc2)c2c3cc(-c4cnc(N)c(C(F)(F)F)c4)ccc3ncc21",
+      "phase": "PHASE_1",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 1, with 1 investigational indication.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 527.51,
+        "logp": 4.76,
+        "hbd": 1,
+        "hba": 7,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 134.49,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 3,
+        "fraction_csp3": 0.185,
+        "num_aromatic_rings": 5,
+        "heavy_atom_count": 39,
+        "molar_refractivity": 137.8,
+        "veber_compliant": true,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": true,
+        "drug_score": "3/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "cyanate_/aminonitrile_/thiocyanate",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=4.8 > 3.7, MW=528 > 350)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "PIK3CA",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=PANULISIB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=PANULISIB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=PANULISIB"
+      }
+    },
+    {
+      "drug": "COPANLISIB",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "COc1c(OCCCN2CCOCC2)ccc2c1N=C(NC(=O)c1cnc(N)nc1)N1CCN=C21",
+      "phase": "APPROVAL",
+      "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 3 approved and 12 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 480.53,
+        "logp": 0.66,
+        "hbd": 2,
+        "hba": 11,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 139.79,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 7,
+        "fraction_csp3": 0.435,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 35,
+        "molar_refractivity": 129.48,
+        "veber_compliant": true,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "2/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "Aliphatic_long_chain",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "PIK3CA",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=COPANLISIB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=COPANLISIB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=COPANLISIB"
+      }
+    },
+    {
+      "drug": "IZORLISIB",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CS(=O)(=O)N1CCc2c(-c3cnc(N)nc3)nc(N3CCOCC3)nc21",
+      "phase": "PHASE_1_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 1 2 (across all indications), with 2 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 377.43,
+        "logp": -0.33,
+        "hbd": 1,
+        "hba": 9,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 127.43,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 3,
+        "fraction_csp3": 0.467,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 26,
+        "molar_refractivity": 96.4,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "target": "PIK3CA",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=IZORLISIB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=IZORLISIB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=IZORLISIB"
+      }
+    },
+    {
+      "drug": "PILARALISIB",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "COc1ccc(Cl)c(Nc2nc3ccccc3nc2NS(=O)(=O)c2cccc(NC(=O)C(C)(C)N)c2)c1",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 6 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 541.03,
+        "logp": 4.51,
+        "hbd": 4,
+        "hba": 8,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 148.33,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 8,
+        "fraction_csp3": 0.16,
+        "num_aromatic_rings": 4,
+        "heavy_atom_count": 37,
+        "molar_refractivity": 144.97,
+        "veber_compliant": false,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": true,
+        "drug_score": "2/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": true,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=4.5 > 3.7, MW=541 > 350)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aromatic_secondary_amine",
+            "description": "Potential AMES mutagenicity: Aromatic secondary amine detected"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "PIK3CA",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=PILARALISIB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=PILARALISIB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=PILARALISIB"
+      }
+    },
+    {
+      "drug": "RECILISIB",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "O=C(O)c1ccc(/C=C/S(=O)(=O)Cc2ccc(Cl)cc2)cc1",
+      "phase": "PHASE_1",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 1, with 1 investigational indication.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 336.8,
+        "logp": 3.62,
+        "hbd": 1,
+        "hba": 3,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 71.44,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 5,
+        "fraction_csp3": 0.062,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 22,
+        "molar_refractivity": 86.51,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "target": "PIK3CA",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=RECILISIB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=RECILISIB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=RECILISIB"
+      }
+    },
+    {
+      "drug": "SF-1126",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "N=C(N)NCCC[C@H](NC(=O)CCC(=O)OC[N+]1(c2cc(=O)c3cccc(-c4ccccc4)c3o2)CCOCC1)C(=O)NCC(=O)N[C@@H](CC(=O)O)C(=O)N[C@@H](CO)C(=O)[O-]",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 5 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 852.86,
+        "logp": -2.87,
+        "hbd": 9,
+        "hba": 14,
+        "lipinski_violations": 3,
+        "pass_lipinski": false
+      },
+      "admet": {
+        "tpsa": 341.7,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 22,
+        "fraction_csp3": 0.41,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 61,
+        "molar_refractivity": 212.76,
+        "veber_compliant": false,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "0/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 4,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "Aliphatic_long_chain",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "imine_1",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "imine_2",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "quaternary_nitrogen_2",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "High",
+        "is_clean": false
+      },
+      "target": "PIK3CA",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=SF-1126",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=SF-1126",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=SF-1126"
+      }
+    },
+    {
+      "drug": "DACTOLISIB",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "Cc1ccc(S(=O)(=O)O)cc1.Cn1c(=O)n(-c2ccc(C(C)(C)C#N)cc2)c2c3cc(-c4cnc5ccccc5c4)ccc3ncc21",
+      "phase": "PHASE_3",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 3 (across all indications), with 10 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 641.75,
+        "logp": 7.14,
+        "hbd": 1,
+        "hba": 6,
+        "lipinski_violations": 2,
+        "pass_lipinski": false
+      },
+      "admet": {
+        "tpsa": 130.87,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 4,
+        "fraction_csp3": 0.135,
+        "num_aromatic_rings": 7,
+        "heavy_atom_count": 47,
+        "molar_refractivity": 184.19,
+        "veber_compliant": true,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "1/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "Sulfonic_acid_2",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=7.1 > 3.7, MW=642 > 350)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "PIK3CA",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=DACTOLISIB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=DACTOLISIB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=DACTOLISIB"
+      }
+    },
+    {
+      "drug": "SAMOTOLISIB",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CO[C@@H](C)Cn1c(=O)n(C)c2cnc3ccc(-c4cncc(C(C)(C)O)c4)cc3c21",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 5 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 406.49,
+        "logp": 3.21,
+        "hbd": 1,
+        "hba": 5,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 82.17,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 5,
+        "fraction_csp3": 0.348,
+        "num_aromatic_rings": 4,
+        "heavy_atom_count": 30,
+        "molar_refractivity": 117.43,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "target": "PIK3CA",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=SAMOTOLISIB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=SAMOTOLISIB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=SAMOTOLISIB"
+      }
+    },
+    {
+      "drug": "PICTILISIB",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CS(=O)(=O)N1CCN(Cc2csc3c(N4CCOCC4)nc(-c4cccc5[nH]ncc45)nc23)CC1",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 4 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 513.65,
+        "logp": 2.15,
+        "hbd": 1,
+        "hba": 9,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 107.55,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 5,
+        "fraction_csp3": 0.435,
+        "num_aromatic_rings": 4,
+        "heavy_atom_count": 35,
+        "molar_refractivity": 137.23,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": true,
+        "drug_score": "4/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "target": "PIK3CA",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=PICTILISIB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=PICTILISIB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=PICTILISIB"
+      }
+    },
+    {
+      "drug": "ALPELISIB",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "Cc1nc(NC(=O)N2CCC[C@H]2C(N)=O)sc1-c1ccnc(C(C)(C)C(F)(F)F)c1",
+      "phase": "APPROVAL",
+      "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 4 approved and 10 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 441.48,
+        "logp": 3.84,
+        "hbd": 2,
+        "hba": 5,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 101.21,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 4,
+        "fraction_csp3": 0.474,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 30,
+        "molar_refractivity": 107.1,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=3.8 > 3.7, MW=441 > 350)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "PIK3CA",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=ALPELISIB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=ALPELISIB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=ALPELISIB"
+      }
+    },
+    {
+      "drug": "SONOLISIB",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "C=CCN(/C=C1/C(=O)O[C@H](COC)[C@@]2(C)C1=C(O)C(=O)C1=C2[C@H](OC(C)=O)C[C@]2(C)C(=O)CC[C@@H]12)CC=C",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 4 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 525.6,
+        "logp": 3.13,
+        "hbd": 1,
+        "hba": 9,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 119.44,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 8,
+        "fraction_csp3": 0.517,
+        "num_aromatic_rings": 0,
+        "heavy_atom_count": 38,
+        "molar_refractivity": 137.61,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": true,
+        "drug_score": "4/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 2,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "isolated_alkene",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "Michael_acceptor_1",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "PIK3CA",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=SONOLISIB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=SONOLISIB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=SONOLISIB"
+      }
+    },
+    {
+      "drug": "PKI-179",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "O=C(Nc1ccncc1)Nc1ccc(-c2nc(N3CCOCC3)nc(N3C4CCC3COC4)n2)cc1",
+      "phase": "PHASE_1",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 1, with 1 investigational indication.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 488.55,
+        "logp": 2.78,
+        "hbd": 2,
+        "hba": 9,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 117.63,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 5,
+        "fraction_csp3": 0.4,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 36,
+        "molar_refractivity": 135.28,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": true,
+        "drug_score": "4/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aromatic_secondary_amine",
+            "description": "Potential AMES mutagenicity: Aromatic secondary amine detected"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "PIK3CA",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=PKI-179",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=PKI-179",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=PKI-179"
+      }
+    },
+    {
+      "drug": "GSK-1059615",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "O=C(O)CCNc1cc(N2CCc3ccccc3CC2)nc(-c2cccnc2)n1",
+      "phase": "PHASE_1",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 1 (across all indications), with 4 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 389.46,
+        "logp": 3.03,
+        "hbd": 2,
+        "hba": 6,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 91.24,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 6,
+        "fraction_csp3": 0.273,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 29,
+        "molar_refractivity": 112.07,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "target": "PIK3CA",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=GSK-1059615",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=GSK-1059615",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=GSK-1059615"
+      }
+    },
+    {
+      "drug": "PF-04691502",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "COc1ccc(-c2cc3c(C)nc(N)nc3n([C@H]3CC[C@H](OCCO)CC3)c2=O)cn1",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 4 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 425.49,
+        "logp": 2.25,
+        "hbd": 2,
+        "hba": 8,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 125.38,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 6,
+        "fraction_csp3": 0.455,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 31,
+        "molar_refractivity": 117.06,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "target": "PIK3CA",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=PF-04691502",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=PF-04691502",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=PF-04691502"
+      }
+    },
+    {
+      "drug": "PREXASERTIB",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "COc1cccc(OCCCN)c1-c1cc(Nc2cnc(C#N)cn2)n[nH]1",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 7 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 365.4,
+        "logp": 2.22,
+        "hbd": 3,
+        "hba": 8,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 134.76,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 8,
+        "fraction_csp3": 0.222,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 27,
+        "molar_refractivity": 99.77,
+        "veber_compliant": true,
+        "egan_compliant": false,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "4/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "Aliphatic_long_chain",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "CHEK2",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=PREXASERTIB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=PREXASERTIB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=PREXASERTIB"
+      }
+    },
+    {
+      "drug": "XL-844",
+      "drug_type": "unknown",
+      "category": "small_molecules",
+      "smiles": "C1=CC=C(C(=C1)NC(=O)NC2=NC=CN=C2)OCCCN",
+      "phase": "PHASE_1",
+      "description": "Unknown drug with a maximum clinical stage of Phase 1, with 1 investigational indication.",
+      "source": "pubchem",
+      "lipinski": {
+        "mw": 287.32,
+        "logp": 1.85,
+        "hbd": 3,
+        "hba": 5,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 102.16,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 6,
+        "fraction_csp3": 0.214,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 21,
+        "molar_refractivity": 80.28,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": false,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "Aliphatic_long_chain",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aromatic_secondary_amine",
+            "description": "Potential AMES mutagenicity: Aromatic secondary amine detected"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "CHEK2",
+      "source_type": "host_drug",
+      "references": {
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=XL-844",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=XL-844"
+      }
+    }
+  ],
+  "supplements": [
+    {
+      "drug": "VITAMIN D",
+      "description": "Clinical studies suggest that adequate vitamin D levels are associated with improved prognosis and reduced recurrence risk in breast cancer patients.",
+      "phase": null,
+      "category": "supplements",
+      "drug_type": "supplement",
+      "source": "gemini",
+      "source_type": "ai_discovered",
+      "smiles": "C=C1CC[C@H](O)C/C1=C/C=C1\\CCC[C@]2(C)[C@@H]([C@H](C)/C=C/[C@H](C)C(C)C)CC[C@@H]12",
+      "references": {
+        "pubmed_search": "https://pubmed.ncbi.nlm.nih.gov/?term=VITAMIN+D+breast+cancer",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=VITAMIN+D",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=VITAMIN+D",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=VITAMIN+D"
+      },
+      "lipinski": {
+        "mw": 396.66,
+        "logp": 7.64,
+        "hbd": 1,
+        "hba": 1,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 20.23,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 5,
+        "fraction_csp3": 0.714,
+        "num_aromatic_rings": 0,
+        "heavy_atom_count": 29,
+        "molar_refractivity": 125.64,
+        "veber_compliant": true,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "2/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "isolated_alkene",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=7.6 > 3.7, MW=397 > 350)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      }
+    },
+    {
+      "drug": "OMEGA-3 FATTY ACIDS",
+      "description": "Clinical trials indicate that omega-3 fatty acid supplementation may help reduce inflammation, improve quality of life, and mitigate certain chemotherapy-induced side effects in breast cancer patients.",
+      "phase": null,
+      "category": "supplements",
+      "drug_type": "supplement",
+      "source": "gemini",
+      "source_type": "ai_discovered",
+      "smiles": null,
+      "references": {
+        "pubmed_search": "https://pubmed.ncbi.nlm.nih.gov/?term=OMEGA-3+FATTY+ACIDS+breast+cancer",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=OMEGA-3+FATTY+ACIDS",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=OMEGA-3+FATTY+ACIDS",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=OMEGA-3+FATTY+ACIDS"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    },
+    {
+      "drug": "CURCUMIN",
+      "description": "Human clinical trials have explored curcumin's role as an adjunct therapy, showing potential benefits in reducing chemotherapy-related side effects and improving quality of life in breast cancer patients.",
+      "phase": null,
+      "category": "supplements",
+      "drug_type": "supplement",
+      "source": "gemini",
+      "source_type": "ai_discovered",
+      "smiles": "COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O",
+      "references": {
+        "pubmed_search": "https://pubmed.ncbi.nlm.nih.gov/?term=CURCUMIN+breast+cancer",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CURCUMIN",
+        "pubchem_cid": 969516,
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/969516",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CURCUMIN",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CURCUMIN"
+      },
+      "lipinski": {
+        "mw": 368.39,
+        "logp": 3.37,
+        "hbd": 2,
+        "hba": 6,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 93.06,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 8,
+        "fraction_csp3": 0.143,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 27,
+        "molar_refractivity": 102.02,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 2,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "beta-keto/anhydride",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "Michael_acceptor_1",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      }
+    },
+    {
+      "drug": "MELATONIN",
+      "description": "Clinical research suggests melatonin may improve sleep quality, reduce fatigue, and potentially enhance the efficacy of conventional treatments in some breast cancer settings.",
+      "phase": null,
+      "category": "supplements",
+      "drug_type": "supplement",
+      "source": "gemini",
+      "source_type": "ai_discovered",
+      "smiles": "COc1ccc2[nH]cc(CCNC(C)=O)c2c1",
+      "references": {
+        "pubmed_search": "https://pubmed.ncbi.nlm.nih.gov/?term=MELATONIN+breast+cancer",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=MELATONIN",
+        "pubchem_cid": 896,
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/896",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=MELATONIN",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=MELATONIN"
+      },
+      "lipinski": {
+        "mw": 232.28,
+        "logp": 1.86,
+        "hbd": 2,
+        "hba": 2,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 54.12,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 4,
+        "fraction_csp3": 0.308,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 17,
+        "molar_refractivity": 67.24,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": true,
+        "drug_score": "4/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      }
+    },
+    {
+      "drug": "COENZYME Q10",
+      "description": "Clinical studies demonstrate that Coenzyme Q10 supplementation can help reduce the cardiotoxicity associated with anthracycline chemotherapy in breast cancer patients.",
+      "phase": null,
+      "category": "supplements",
+      "drug_type": "supplement",
+      "source": "gemini",
+      "source_type": "ai_discovered",
+      "smiles": "COC1=C(OC)C(=O)C(C/C=C(\\C)CC/C=C(\\C)CC/C=C(\\C)CC/C=C(\\C)CC/C=C(\\C)CC/C=C(\\C)CC/C=C(\\C)CC/C=C(\\C)CC/C=C(\\C)CCC=C(C)C)=C(C)C1=O",
+      "references": {
+        "pubmed_search": "https://pubmed.ncbi.nlm.nih.gov/?term=COENZYME+Q10+breast+cancer",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=COENZYME+Q10",
+        "pubchem_cid": 5281915,
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/5281915",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=COENZYME+Q10",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=COENZYME+Q10"
+      },
+      "lipinski": {
+        "mw": 863.36,
+        "logp": 17.85,
+        "hbd": 0,
+        "hba": 4,
+        "lipinski_violations": 2,
+        "pass_lipinski": false
+      },
+      "admet": {
+        "tpsa": 52.6,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 31,
+        "fraction_csp3": 0.559,
+        "num_aromatic_rings": 0,
+        "heavy_atom_count": 63,
+        "molar_refractivity": 274.72,
+        "veber_compliant": false,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "0/5"
+      },
+      "toxicity": {
+        "pains_alerts": 1,
+        "brenk_alerts": 2,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "PAINS",
+            "name": "quinone_A(370)",
+            "description": "Pan-assay interference compound — may cause false positives in HTS"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "chinone_1",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "isolated_alkene",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=17.9 > 3.7, MW=863 > 350)"
+          }
+        ],
+        "risk_level": "High",
+        "is_clean": false
+      }
+    }
+  ]
+}

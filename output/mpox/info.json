@@ -1,0 +1,18 @@
+{
+  "mode": "Pathogen Search",
+  "query": "mpox",
+  "organism": "Monkeypox virus",
+  "common_name": "MPXV",
+  "taxonomy_id": 10244,
+  "lineage": [
+    "Viruses",
+    "Varidnaviria",
+    "Bamfordvirae",
+    "Nucleocytoviricota",
+    "Pokkesviricetes",
+    "Chitovirales",
+    "Poxviridae",
+    "Chordopoxvirinae"
+  ],
+  "total_reviewed_proteins": 5
+}

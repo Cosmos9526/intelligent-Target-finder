@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "KCNJ11",
+    "name": "potassium inwardly rectifying channel subfamily J member 11",
+    "overall_score": "92.5%"
+  },
+  {
+    "symbol": "ABCC8",
+    "name": "ATP binding cassette subfamily C member 8",
+    "overall_score": "92.0%"
+  },
+  {
+    "symbol": "GCK",
+    "name": "glucokinase",
+    "overall_score": "92.0%"
+  }
+]

@@ -1,0 +1,633 @@
+{
+  "small_molecules": [
+    {
+      "drug": "GALANTAMINE HYDROBROMIDE",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "Br.COc1ccc2c3c1O[C@H]1C[C@@H](O)C=C[C@@]31CCN(C)C2",
+      "phase": 4,
+      "description": "Small molecule drug with a maximum clinical trial phase of IV (across all indications) that was first approved in 2001 and is indicated for alzheimer disease and dementia and has 6 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 368.27,
+        "logp": 2.43,
+        "hbd": 1,
+        "hba": 4,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 41.93,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 1,
+        "fraction_csp3": 0.529,
+        "num_aromatic_rings": 1,
+        "heavy_atom_count": 22,
+        "molar_refractivity": 90.12,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "isolated_alkene",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=GALANTAMINE+HYDROBROMIDE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=GALANTAMINE+HYDROBROMIDE",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=GALANTAMINE+HYDROBROMIDE"
+      }
+    },
+    {
+      "drug": "DONEPEZIL",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "COc1cc2c(cc1OC)C(=O)C(CC1CCN(Cc3ccccc3)CC1)C2",
+      "phase": 4,
+      "description": "Small molecule drug with a maximum clinical trial phase of IV (across all indications) that was first approved in 1996 and is indicated for alzheimer disease and dementia and has 33 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 379.5,
+        "logp": 4.36,
+        "hbd": 0,
+        "hba": 4,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 38.77,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 6,
+        "fraction_csp3": 0.458,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 28,
+        "molar_refractivity": 110.13,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=4.4 > 3.7, MW=380 > 350)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=DONEPEZIL",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=DONEPEZIL",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=DONEPEZIL"
+      }
+    },
+    {
+      "drug": "DONEPEZIL HYDROCHLORIDE",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "COc1cc2c(cc1OC)C(=O)C(CC1CCN(Cc3ccccc3)CC1)C2",
+      "phase": 4,
+      "description": "Small molecule drug with a maximum clinical trial phase of IV (across all indications) that was first approved in 1996 and is indicated for alzheimer disease and dementia and has 10 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 379.5,
+        "logp": 4.36,
+        "hbd": 0,
+        "hba": 4,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 38.77,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 6,
+        "fraction_csp3": 0.458,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 28,
+        "molar_refractivity": 110.13,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=4.4 > 3.7, MW=380 > 350)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=DONEPEZIL+HYDROCHLORIDE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=DONEPEZIL+HYDROCHLORIDE",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=DONEPEZIL+HYDROCHLORIDE"
+      }
+    },
+    {
+      "drug": "TACRINE",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "Nc1c2c(nc3ccccc13)CCCC2",
+      "phase": 4,
+      "description": "Small molecule drug with a maximum clinical trial phase of IV (across all indications) that was first approved in 1993 and is indicated for dementia and has 1 investigational indication.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 198.27,
+        "logp": 2.7,
+        "hbd": 1,
+        "hba": 2,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 38.91,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 0,
+        "fraction_csp3": 0.308,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 15,
+        "molar_refractivity": 62.8,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "3/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aminopyridine",
+            "description": "Potential AMES mutagenicity: Aminopyridine detected"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=TACRINE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=TACRINE",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=TACRINE"
+      }
+    },
+    {
+      "drug": "ISOFLUROPHATE",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CC(C)OP(=O)(F)OC(C)C",
+      "phase": 4,
+      "description": "Small molecule drug with a maximum clinical trial phase of IV that was first approved in 1957 and is indicated for glaucoma.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 184.15,
+        "logp": 2.91,
+        "hbd": 0,
+        "hba": 3,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 35.53,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 4,
+        "fraction_csp3": 1.0,
+        "num_aromatic_rings": 0,
+        "heavy_atom_count": 11,
+        "molar_refractivity": 41.16,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "3/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "phosphor",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=ISOFLUROPHATE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=ISOFLUROPHATE",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=ISOFLUROPHATE"
+      }
+    },
+    {
+      "drug": "RIVASTIGMINE",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CCN(C)C(=O)Oc1cccc([C@H](C)N(C)C)c1",
+      "phase": 4,
+      "description": "Small molecule drug with a maximum clinical trial phase of IV (across all indications) that was first approved in 1998 and has 3 approved and 16 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 250.34,
+        "logp": 2.76,
+        "hbd": 0,
+        "hba": 3,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 32.78,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 4,
+        "fraction_csp3": 0.5,
+        "num_aromatic_rings": 1,
+        "heavy_atom_count": 18,
+        "molar_refractivity": 72.87,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": true,
+        "drug_score": "4/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=RIVASTIGMINE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=RIVASTIGMINE",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=RIVASTIGMINE"
+      }
+    },
+    {
+      "drug": "ECHOTHIOPHATE",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CCOP(=O)(OCC)SCC[N+](C)(C)C",
+      "phase": 4,
+      "description": "Small molecule drug with a maximum clinical trial phase of IV that was first approved in 1960 and is indicated for glaucoma.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 256.33,
+        "logp": 2.61,
+        "hbd": 0,
+        "hba": 4,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 35.53,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 8,
+        "fraction_csp3": 1.0,
+        "num_aromatic_rings": 0,
+        "heavy_atom_count": 15,
+        "molar_refractivity": 66.22,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": true,
+        "drug_score": "4/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 2,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "phosphor",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "quaternary_nitrogen_2",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=ECHOTHIOPHATE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=ECHOTHIOPHATE",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=ECHOTHIOPHATE"
+      }
+    },
+    {
+      "drug": "NEOSTIGMINE",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CN(C)C(=O)Oc1cccc([N+](C)(C)C)c1",
+      "phase": 4,
+      "description": "Small molecule drug with a maximum clinical trial phase of IV (across all indications) that was first approved in 2013 and is indicated for myasthenia gravis and glaucoma and has 11 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 223.3,
+        "logp": 1.94,
+        "hbd": 0,
+        "hba": 2,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 29.54,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 2,
+        "fraction_csp3": 0.417,
+        "num_aromatic_rings": 1,
+        "heavy_atom_count": 16,
+        "molar_refractivity": 65.72,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": true,
+        "drug_score": "4/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "quaternary_nitrogen_2",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=NEOSTIGMINE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=NEOSTIGMINE",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=NEOSTIGMINE"
+      }
+    },
+    {
+      "drug": "PHYSOSTIGMINE",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CNC(=O)Oc1ccc2c(c1)C1(C)CCN(C)C1N2C.O=C(O)c1ccccc1O",
+      "phase": 3,
+      "description": "Small molecule drug with a maximum clinical trial phase of III (across all indications) and is indicated for glaucoma and has 3 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 413.47,
+        "logp": 2.86,
+        "hbd": 3,
+        "hba": 6,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 102.34,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 2,
+        "fraction_csp3": 0.364,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 30,
+        "molar_refractivity": 113.38,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=PHYSOSTIGMINE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=PHYSOSTIGMINE",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=PHYSOSTIGMINE"
+      }
+    },
+    {
+      "drug": "PRALIDOXIME CHLORIDE",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "C[n+]1ccccc1CN=O",
+      "phase": 4,
+      "description": "Small molecule drug with a maximum clinical trial phase of IV (across all indications) that was first approved in 1964 and is indicated for poisoning and myasthenia gravis.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 137.16,
+        "logp": 0.78,
+        "hbd": 0,
+        "hba": 2,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 33.31,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 2,
+        "fraction_csp3": 0.286,
+        "num_aromatic_rings": 1,
+        "heavy_atom_count": 10,
+        "molar_refractivity": 37.12,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "3/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "quaternary_nitrogen_1",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=PRALIDOXIME+CHLORIDE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=PRALIDOXIME+CHLORIDE",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=PRALIDOXIME+CHLORIDE"
+      }
+    },
+    {
+      "drug": "PYRIDOSTIGMINE BROMIDE",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CN(C)C(=O)Oc1ccc[n+](C)c1.[Br-]",
+      "phase": 4,
+      "description": "Small molecule drug with a maximum clinical trial phase of IV (across all indications) that was first approved in 1955 and is indicated for myasthenia gravis and has 8 investigational indications. This drug has a black box warning from the FDA.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 261.12,
+        "logp": -2.42,
+        "hbd": 0,
+        "hba": 2,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 33.42,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 1,
+        "fraction_csp3": 0.333,
+        "num_aromatic_rings": 1,
+        "heavy_atom_count": 14,
+        "molar_refractivity": 47.33,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "3/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "quaternary_nitrogen_1",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=PYRIDOSTIGMINE+BROMIDE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=PYRIDOSTIGMINE+BROMIDE",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=PYRIDOSTIGMINE+BROMIDE"
+      }
+    },
+    {
+      "drug": "NEOSTIGMINE METHYLSULFATE",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CN(C)C(=O)Oc1cccc([N+](C)(C)C)c1",
+      "phase": 4,
+      "description": "Small molecule drug with a maximum clinical trial phase of IV (across all indications) that was first approved in 2013 and is indicated for myasthenia gravis and has 1 investigational indication.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 223.3,
+        "logp": 1.94,
+        "hbd": 0,
+        "hba": 2,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 29.54,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 2,
+        "fraction_csp3": 0.417,
+        "num_aromatic_rings": 1,
+        "heavy_atom_count": 16,
+        "molar_refractivity": 65.72,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": true,
+        "drug_score": "4/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "quaternary_nitrogen_2",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=NEOSTIGMINE+METHYLSULFATE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=NEOSTIGMINE+METHYLSULFATE",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=NEOSTIGMINE+METHYLSULFATE"
+      }
+    }
+  ]
+}

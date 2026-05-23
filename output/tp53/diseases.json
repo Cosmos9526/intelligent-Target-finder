@@ -1,0 +1,22 @@
+[
+  {
+    "disease": "Li-Fraumeni syndrome",
+    "score": "87.6%"
+  },
+  {
+    "disease": "hepatocellular carcinoma",
+    "score": "79.6%"
+  },
+  {
+    "disease": "head and neck squamous cell carcinoma",
+    "score": "77.7%"
+  },
+  {
+    "disease": "Hereditary breast cancer",
+    "score": "74.3%"
+  },
+  {
+    "disease": "hereditary breast carcinoma",
+    "score": "74.3%"
+  }
+]

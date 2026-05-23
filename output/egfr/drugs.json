@@ -1,0 +1,223 @@
+{
+  "small_molecules": [
+    {
+      "drug": "CHEMBL137617",
+      "drug_type": "unknown",
+      "category": "small_molecules",
+      "smiles": "C/N=N/Nc1ccc2ncnc(Nc3cccc(Br)c3)c2c1",
+      "phase": null,
+      "description": "",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 357.22,
+        "logp": 4.54,
+        "hbd": 2,
+        "hba": 5,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 74.56,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 4,
+        "fraction_csp3": 0.067,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 22,
+        "molar_refractivity": 91.37,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 1,
+        "brenk_alerts": 2,
+        "herg_risk": true,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "PAINS",
+            "name": "azo_A(324)",
+            "description": "Pan-assay interference compound — may cause false positives in HTS"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "diazo_group",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "Oxygen-nitrogen_single_bond",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=4.5 > 3.7, MW=357 > 350)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aromatic_secondary_amine",
+            "description": "Potential AMES mutagenicity: Aromatic secondary amine detected"
+          }
+        ],
+        "risk_level": "High",
+        "is_clean": false
+      },
+      "source_type": "antiviral_compound",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CHEMBL137617",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CHEMBL137617",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CHEMBL137617"
+      }
+    },
+    {
+      "drug": "CHEMBL153577",
+      "drug_type": "unknown",
+      "category": "small_molecules",
+      "smiles": "CC(=O)N(C)/N=N/c1ccc2ncnc(Nc3cccc(C)c3)c2c1",
+      "phase": null,
+      "description": "",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 334.38,
+        "logp": 4.16,
+        "hbd": 1,
+        "hba": 6,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 82.84,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 4,
+        "fraction_csp3": 0.167,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 25,
+        "molar_refractivity": 96.96,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 1,
+        "brenk_alerts": 2,
+        "herg_risk": false,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "PAINS",
+            "name": "azo_A(324)",
+            "description": "Pan-assay interference compound — may cause false positives in HTS"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "diazo_group",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "Oxygen-nitrogen_single_bond",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aromatic_secondary_amine",
+            "description": "Potential AMES mutagenicity: Aromatic secondary amine detected"
+          }
+        ],
+        "risk_level": "High",
+        "is_clean": false
+      },
+      "source_type": "antiviral_compound",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CHEMBL153577",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CHEMBL153577",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CHEMBL153577"
+      }
+    },
+    {
+      "drug": "CHEMBL152448",
+      "drug_type": "unknown",
+      "category": "small_molecules",
+      "smiles": "CN(CO)/N=N/c1ccc2ncnc(Nc3cccc(Br)c3)c2c1",
+      "phase": null,
+      "description": "",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 387.24,
+        "logp": 4.02,
+        "hbd": 2,
+        "hba": 6,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 86.0,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 5,
+        "fraction_csp3": 0.125,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 24,
+        "molar_refractivity": 96.33,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 1,
+        "brenk_alerts": 3,
+        "herg_risk": true,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "PAINS",
+            "name": "azo_A(324)",
+            "description": "Pan-assay interference compound — may cause false positives in HTS"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "diazo_group",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "het-C-het_not_in_ring",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "Oxygen-nitrogen_single_bond",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=4.0 > 3.7, MW=387 > 350)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aromatic_secondary_amine",
+            "description": "Potential AMES mutagenicity: Aromatic secondary amine detected"
+          }
+        ],
+        "risk_level": "High",
+        "is_clean": false
+      },
+      "source_type": "antiviral_compound",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CHEMBL152448",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CHEMBL152448",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CHEMBL152448"
+      }
+    }
+  ]
+}

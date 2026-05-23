@@ -1,0 +1,28 @@
+{
+  "symbol": "MDM2",
+  "name": "MDM2",
+  "id": "ENSG00000135679",
+  "alternative_names": [
+    "E3 ubiquitin-protein ligase Mdm2",
+    "MDM2",
+    "Hdm2",
+    "HDM2",
+    "MGC5370",
+    "Double minute 2 protein",
+    "Oncoprotein Mdm2",
+    "RING-type E3 ubiquitin transferase Mdm2",
+    "p53-binding protein Mdm2",
+    "ACTFS",
+    "HDMX",
+    "LSKB",
+    "hdm2",
+    "E3 ubiquitin-protein ligase Mdm2",
+    "MDM2 oncogene, E3 ubiquitin protein ligase",
+    "MDM2 proto-oncogene, E3 ubiquitin protein ligase",
+    "Mdm2, p53 E3 ubiquitin protein ligase homolog",
+    "Mdm2, transformed 3T3 cell double minute 2, p53 binding protein",
+    "double minute 2, human homolog of; p53-binding protein",
+    "oncoprotein Mdm2",
+    "MDM2"
+  ]
+}

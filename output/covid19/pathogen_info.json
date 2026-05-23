@@ -1,0 +1,15 @@
+{
+  "organism": "Severe acute respiratory syndrome coronavirus 2",
+  "common_name": "2019-nCoV",
+  "taxonomy_id": 2697049,
+  "lineage": [
+    "Viruses",
+    "Riboviria",
+    "Orthornavirae",
+    "Pisuviricota",
+    "Pisoniviricetes",
+    "Nidovirales",
+    "Cornidovirineae",
+    "Coronaviridae"
+  ]
+}

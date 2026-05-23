@@ -1,0 +1,201 @@
+{
+  "small_molecules": [
+    {
+      "drug": "BELVARAFENIB",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "Cc1ccc2c(Nc3cccc(Cl)c3F)nccc2c1NC(=O)c1csc2c(N)ncnc12",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2, with 1 investigational indication.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 478.94,
+        "logp": 5.92,
+        "hbd": 3,
+        "hba": 7,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 105.82,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 4,
+        "fraction_csp3": 0.043,
+        "num_aromatic_rings": 5,
+        "heavy_atom_count": 33,
+        "molar_refractivity": 130.95,
+        "veber_compliant": true,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "2/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": true,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=5.9 > 3.7, MW=479 > 350)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aromatic_secondary_amine",
+            "description": "Potential AMES mutagenicity: Aromatic secondary amine detected"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=BELVARAFENIB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=BELVARAFENIB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=BELVARAFENIB"
+      }
+    },
+    {
+      "drug": "REGORAFENIB",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CNC(=O)c1cc(Oc2ccc(NC(=O)Nc3ccc(Cl)c(C(F)(F)F)c3)c(F)c2)ccn1",
+      "phase": "APPROVAL",
+      "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 4 approved and 30 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 482.82,
+        "logp": 5.69,
+        "hbd": 3,
+        "hba": 4,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 92.35,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 5,
+        "fraction_csp3": 0.095,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 33,
+        "molar_refractivity": 113.2,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "3/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": true,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=5.7 > 3.7, MW=483 > 350)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aromatic_secondary_amine",
+            "description": "Potential AMES mutagenicity: Aromatic secondary amine detected"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=REGORAFENIB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=REGORAFENIB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=REGORAFENIB"
+      }
+    },
+    {
+      "drug": "PLIXORAFENIB",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "O=C(c1c(F)ccc(NS(=O)(=O)N2CC[C@@H](F)C2)c1F)c1c[nH]c2ncc(-c3cnc(C4CC4)nc3)cc12",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 9 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 542.54,
+        "logp": 4.11,
+        "hbd": 2,
+        "hba": 6,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 120.94,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 7,
+        "fraction_csp3": 0.28,
+        "num_aromatic_rings": 4,
+        "heavy_atom_count": 38,
+        "molar_refractivity": 132.51,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": true,
+        "drug_score": "4/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": true,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=4.1 > 3.7, MW=543 > 350)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aromatic_secondary_amine",
+            "description": "Potential AMES mutagenicity: Aromatic secondary amine detected"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=PLIXORAFENIB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=PLIXORAFENIB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=PLIXORAFENIB"
+      }
+    }
+  ],
+  "antibodies_nanobodies": [
+    {
+      "drug": "CETUXIMAB",
+      "drug_type": "biological",
+      "category": "antibodies_nanobodies",
+      "description": "Participants received weekly intravenous infusions of Cetuximab at a dose of 250 milligrams per square meter (mg/m\\^2) until disease progression (according to Response Evaluation Criteria in Solid Tum",
+      "phase": 2,
+      "smiles": null,
+      "source": "clinicaltrials.gov",
+      "source_type": "clinical_trial",
+      "trial_status": "TERMINATED",
+      "references": {
+        "nct_id": "NCT04515394",
+        "clinicaltrials_url": "https://clinicaltrials.gov/study/NCT04515394",
+        "trial_title": "Study of Tepotinib Combined With Cetuximab in Participants With Left-Sided RAS/BRAF Wild Type Metastatic Colorectal Cancer (PERSPECTIVE)",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CETUXIMAB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CETUXIMAB"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    }
+  ]
+}

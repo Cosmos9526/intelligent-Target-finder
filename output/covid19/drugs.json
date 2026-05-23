@@ -1,0 +1,562 @@
+{
+  "small_molecules": [
+    {
+      "drug": "ENPATORAN",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "N#Cc1ccc(N2C[C@H](N)C[C@H](C(F)(F)F)C2)c2cccnc12",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 3 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 320.32,
+        "logp": 2.82,
+        "hbd": 1,
+        "hba": 4,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 65.94,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 1,
+        "fraction_csp3": 0.375,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 23,
+        "molar_refractivity": 80.81,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "target": "TLR7",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=ENPATORAN",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=ENPATORAN",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=ENPATORAN"
+      }
+    },
+    {
+      "drug": "HYDROXYCHLOROQUINE",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CCN(CCO)CCCC(C)Nc1ccnc2cc(Cl)ccc12",
+      "phase": "APPROVAL",
+      "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for malaria and 57 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 335.88,
+        "logp": 3.78,
+        "hbd": 2,
+        "hba": 4,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 48.39,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 9,
+        "fraction_csp3": 0.5,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 23,
+        "molar_refractivity": 98.27,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "target": "TLR7",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=HYDROXYCHLOROQUINE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=HYDROXYCHLOROQUINE",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=HYDROXYCHLOROQUINE"
+      }
+    },
+    {
+      "drug": "BAZLITORAN",
+      "drug_type": "unknown",
+      "category": "small_molecules",
+      "smiles": "CC1=CN(C(=O)NC1=O)C2CC(C(O2)COP(=S)(O)OC3CC(OC3COP(=S)(O)OC4CC(OC4COP(=S)(O)OC5C(OC(C5OC)N6C=CC(=O)NC6=O)COP(=S)(O)OC7C(OC(C7OC)N8C=NC9=C8N=C(NC9=O)N)COP(=S)(O)OC1CC(OC1COP(=S)(O)OC1CC(OC1COP(=S)(O)OC1CC(OC1COP(=S)(O)OC1CC(OC1COP(=O)(OC1CC(OC1COP(=S)(O)OC1CC(OC1CO)N1C=CC(=NC1=O)N)N1C=C(C(=O)NC1=O)C)S)N1C=NC2=C(N=CN=C21)N)N1C=C(C(=O)NC1=O)C)N1C=CC(=NC1=O)N)N1C=C(C(=O)NC1=O)C)N1C=C(C(=NC1=O)N)C)N1C=CC2=C1N=C(NC2=O)N)OP(=S)(O)OCC1C(CC(O1)N1C=C(C(=O)NC1=O)C)OP(=S)(O)OCC1C(CC(O1)N1C=CC(=NC1=O)N)OP(=S)(O)OCC1C(CC(O1)N1C=C(C(=O)NC1=O)C)OP(=S)(O)OCC1C(CC(O1)N1C=CC(=NC1=O)N)OP(=S)(O)OCC1C(CC(O1)N1C=C(C(=O)NC1=O)C)OP(=S)(O)OCC1C(C(C(O1)N1C=NC2=C1N=C(NC2=O)N)OC)OP(=S)(O)OCC1C(C(C(O1)N1C=CC(=O)NC1=O)OC)O",
+      "phase": "PHASE_2",
+      "description": "Unknown drug with a maximum clinical stage of Phase 2 (across all indications), with 5 investigational indications.",
+      "source": "pubchem",
+      "lipinski": {
+        "mw": 5800.79,
+        "logp": -5.86,
+        "hbd": 40,
+        "hba": 123,
+        "lipinski_violations": 3,
+        "pass_lipinski": false
+      },
+      "admet": {
+        "tpsa": 2021.88,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 108,
+        "fraction_csp3": 0.57,
+        "num_aromatic_rings": 22,
+        "heavy_atom_count": 366,
+        "molar_refractivity": 1309.95,
+        "veber_compliant": false,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "0/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 2,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "phosphor",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "thiol_2",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "TLR7",
+      "source_type": "host_drug",
+      "references": {
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=BAZLITORAN",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=BAZLITORAN"
+      }
+    },
+    {
+      "drug": "CHEMBL4208240",
+      "drug_type": "unknown",
+      "category": "small_molecules",
+      "smiles": "CC(C)C[C@H](NC(=O)OC1CCN(C(=O)OC(C)(C)C)CC1)C(=O)N[C@@H](C[C@@H]1CCNC1=O)C(O)S(=O)(=O)[O-].[Na+]",
+      "phase": null,
+      "description": "",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 600.67,
+        "logp": -2.59,
+        "hbd": 4,
+        "hba": 10,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 203.5,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 10,
+        "fraction_csp3": 0.833,
+        "num_aromatic_rings": 0,
+        "heavy_atom_count": 40,
+        "molar_refractivity": 137.06,
+        "veber_compliant": false,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "1/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "Sulfonic_acid_2",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "antiviral_compound",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CHEMBL4208240",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CHEMBL4208240",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CHEMBL4208240"
+      }
+    },
+    {
+      "drug": "CHEMBL4203883",
+      "drug_type": "unknown",
+      "category": "small_molecules",
+      "smiles": "CC(C)C[C@H](NC(=O)OC1(Cc2ccccc2)CCN(C(=O)OC(C)(C)C)CC1)C(=O)N[C@@H](C[C@@H]1CCNC1=O)C(O)S(=O)(=O)[O-].[Na+]",
+      "phase": null,
+      "description": "",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 690.79,
+        "logp": -0.98,
+        "hbd": 4,
+        "hba": 10,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 203.5,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 12,
+        "fraction_csp3": 0.677,
+        "num_aromatic_rings": 1,
+        "heavy_atom_count": 47,
+        "molar_refractivity": 166.15,
+        "veber_compliant": false,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "1/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "Sulfonic_acid_2",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "antiviral_compound",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CHEMBL4203883",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CHEMBL4203883",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CHEMBL4203883"
+      }
+    },
+    {
+      "drug": "CHEMBL4471536",
+      "drug_type": "unknown",
+      "category": "small_molecules",
+      "smiles": "CC(=O)c1c(NC(C)C)[nH]c2c(C(F)(F)F)cc(Cl)cc2c1=O",
+      "phase": null,
+      "description": "",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 346.74,
+        "logp": 4.22,
+        "hbd": 2,
+        "hba": 3,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 61.96,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 3,
+        "fraction_csp3": 0.333,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 23,
+        "molar_refractivity": 83.34,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "source_type": "antiviral_compound",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CHEMBL4471536",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CHEMBL4471536",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CHEMBL4471536"
+      }
+    }
+  ],
+  "supplements": [
+    {
+      "drug": "VITAMIN D",
+      "description": "Clinical studies have shown an association between vitamin D deficiency and increased COVID-19 severity, with some trials suggesting supplementation may improve outcomes.",
+      "phase": null,
+      "category": "supplements",
+      "drug_type": "supplement",
+      "source": "gemini",
+      "source_type": "ai_discovered",
+      "smiles": "C=C1CC[C@H](O)C/C1=C/C=C1\\CCC[C@]2(C)[C@@H]([C@H](C)/C=C/[C@H](C)C(C)C)CC[C@@H]12",
+      "references": {
+        "pubmed_search": "https://pubmed.ncbi.nlm.nih.gov/?term=VITAMIN+D+covid19",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=VITAMIN+D",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=VITAMIN+D",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=VITAMIN+D"
+      },
+      "lipinski": {
+        "mw": 396.66,
+        "logp": 7.64,
+        "hbd": 1,
+        "hba": 1,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 20.23,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 5,
+        "fraction_csp3": 0.714,
+        "num_aromatic_rings": 0,
+        "heavy_atom_count": 29,
+        "molar_refractivity": 125.64,
+        "veber_compliant": true,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "2/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "isolated_alkene",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=7.6 > 3.7, MW=397 > 350)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      }
+    },
+    {
+      "drug": "ZINC",
+      "description": "Clinical trials have investigated zinc supplementation for COVID-19, with some evidence suggesting it may support immune function and potentially reduce symptom duration or severity.",
+      "phase": null,
+      "category": "supplements",
+      "drug_type": "supplement",
+      "source": "gemini",
+      "source_type": "ai_discovered",
+      "smiles": "[O-2].[Zn+2]",
+      "references": {
+        "pubmed_search": "https://pubmed.ncbi.nlm.nih.gov/?term=ZINC+covid19",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=ZINC",
+        "pubchem_cid": 23994,
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/23994",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=ZINC",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=ZINC"
+      },
+      "lipinski": {
+        "mw": 81.39,
+        "logp": -0.12,
+        "hbd": 0,
+        "hba": 0,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 28.5,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 0,
+        "fraction_csp3": 0.0,
+        "num_aromatic_rings": 0,
+        "heavy_atom_count": 2,
+        "molar_refractivity": 0.69,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "3/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "heavy_metal",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      }
+    },
+    {
+      "drug": "QUERCETIN",
+      "description": "Clinical studies have demonstrated that quercetin supplementation may reduce the duration of symptoms and the need for hospitalization in patients with mild-to-moderate COVID-19.",
+      "phase": null,
+      "category": "supplements",
+      "drug_type": "supplement",
+      "source": "gemini",
+      "source_type": "ai_discovered",
+      "smiles": "O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12",
+      "references": {
+        "pubmed_search": "https://pubmed.ncbi.nlm.nih.gov/?term=QUERCETIN+covid19",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=QUERCETIN",
+        "pubchem_cid": 5280343,
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/5280343",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=QUERCETIN",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=QUERCETIN"
+      },
+      "lipinski": {
+        "mw": 302.24,
+        "logp": 1.99,
+        "hbd": 5,
+        "hba": 7,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 131.36,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 1,
+        "fraction_csp3": 0.0,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 22,
+        "molar_refractivity": 76.24,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 1,
+        "brenk_alerts": 1,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "PAINS",
+            "name": "catechol_A(92)",
+            "description": "Pan-assay interference compound — may cause false positives in HTS"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "catechol",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      }
+    },
+    {
+      "drug": "MELATONIN",
+      "description": "Clinical trials have explored melatonin's immunomodulatory and anti-inflammatory effects in COVID-19, with some studies indicating potential benefits in reducing disease severity or improving outcomes.",
+      "phase": null,
+      "category": "supplements",
+      "drug_type": "supplement",
+      "source": "gemini",
+      "source_type": "ai_discovered",
+      "smiles": "COc1ccc2[nH]cc(CCNC(C)=O)c2c1",
+      "references": {
+        "pubmed_search": "https://pubmed.ncbi.nlm.nih.gov/?term=MELATONIN+covid19",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=MELATONIN",
+        "pubchem_cid": 896,
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/896",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=MELATONIN",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=MELATONIN"
+      },
+      "lipinski": {
+        "mw": 232.28,
+        "logp": 1.86,
+        "hbd": 2,
+        "hba": 2,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 54.12,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 4,
+        "fraction_csp3": 0.308,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 17,
+        "molar_refractivity": 67.24,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": true,
+        "drug_score": "4/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      }
+    }
+  ],
+  "vaccines": [
+    {
+      "drug": "COVID19 VACCINE",
+      "drug_type": "biological",
+      "category": "vaccines",
+      "description": "COVID19 recombinant spike protein with Advax-SM adjuvant",
+      "phase": 1,
+      "smiles": null,
+      "source": "clinicaltrials.gov",
+      "source_type": "clinical_trial",
+      "trial_status": "COMPLETED",
+      "references": {
+        "nct_id": "NCT04453852",
+        "clinicaltrials_url": "https://clinicaltrials.gov/study/NCT04453852",
+        "trial_title": "Monovalent Recombinant COVID19 Vaccine",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=COVID19+VACCINE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=COVID19+VACCINE"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    }
+  ]
+}

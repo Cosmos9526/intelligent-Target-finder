@@ -1,0 +1,903 @@
+{
+  "small_molecules": [
+    {
+      "drug": "ARZOXIFENE",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "COc1ccc(-c2sc3cc(O)ccc3c2Oc2ccc(OCCN3CCCCC3)cc2)cc1.Cl",
+      "phase": "APPROVAL",
+      "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for breast cancer and 2 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 512.07,
+        "logp": 7.36,
+        "hbd": 1,
+        "hba": 6,
+        "lipinski_violations": 2,
+        "pass_lipinski": false
+      },
+      "admet": {
+        "tpsa": 51.16,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 8,
+        "fraction_csp3": 0.286,
+        "num_aromatic_rings": 4,
+        "heavy_atom_count": 35,
+        "molar_refractivity": 145.03,
+        "veber_compliant": true,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "1/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=7.4 > 3.7, MW=512 > 350)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "ESR1",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=ARZOXIFENE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=ARZOXIFENE",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=ARZOXIFENE"
+      }
+    },
+    {
+      "drug": "MESTRANOL",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "C#C[C@]1(O)CC[C@H]2[C@@H]3CCc4cc(OC)ccc4[C@H]3CC[C@@]21C",
+      "phase": "APPROVAL",
+      "description": "Small molecule drug with a maximum clinical stage of Approval, with an approval for contraception.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 310.44,
+        "logp": 3.92,
+        "hbd": 1,
+        "hba": 2,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 29.46,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 1,
+        "fraction_csp3": 0.619,
+        "num_aromatic_rings": 1,
+        "heavy_atom_count": 23,
+        "molar_refractivity": 91.39,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "triple_bond",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "ESR1",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=MESTRANOL",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=MESTRANOL",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=MESTRANOL"
+      }
+    },
+    {
+      "drug": "ESTRADIOL ACETATE",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CCCCC(=O)O[C@H]1CC[C@H]2[C@@H]3CCc4cc(O)ccc4[C@H]3CC[C@]12C",
+      "phase": "APPROVAL",
+      "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for atrophy and menopause.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 356.51,
+        "logp": 5.35,
+        "hbd": 1,
+        "hba": 3,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 46.53,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 4,
+        "fraction_csp3": 0.696,
+        "num_aromatic_rings": 1,
+        "heavy_atom_count": 26,
+        "molar_refractivity": 102.13,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": false,
+        "drug_score": "4/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=5.4 > 3.7, MW=357 > 350)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "ESR1",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=ESTRADIOL+ACETATE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=ESTRADIOL+ACETATE",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=ESTRADIOL+ACETATE"
+      }
+    },
+    {
+      "drug": "ESTRIOL",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "C[C@]12CC[C@@H]3c4ccc(O)cc4CC[C@H]3[C@@H]1C[C@@H](O)[C@@H]2O",
+      "phase": "APPROVAL",
+      "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 5 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 288.39,
+        "logp": 2.58,
+        "hbd": 3,
+        "hba": 3,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 60.69,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 0,
+        "fraction_csp3": 0.667,
+        "num_aromatic_rings": 1,
+        "heavy_atom_count": 21,
+        "molar_refractivity": 80.12,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "target": "ESR1",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=ESTRIOL",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=ESTRIOL",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=ESTRIOL"
+      }
+    },
+    {
+      "drug": "CLOMIPHENE",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CCN(CC)CCOc1ccc(C(=C(Cl)c2ccccc2)c2ccccc2)cc1.O=C(O)CC(O)(CC(=O)O)C(=O)O",
+      "phase": "APPROVAL",
+      "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for female infertility and 4 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 598.09,
+        "logp": 5.31,
+        "hbd": 4,
+        "hba": 6,
+        "lipinski_violations": 2,
+        "pass_lipinski": false
+      },
+      "admet": {
+        "tpsa": 144.6,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 14,
+        "fraction_csp3": 0.281,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 42,
+        "molar_refractivity": 161.47,
+        "veber_compliant": false,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "0/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "stilbene",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=5.3 > 3.7, MW=598 > 350)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "ESR1",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CLOMIPHENE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CLOMIPHENE",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CLOMIPHENE"
+      }
+    },
+    {
+      "drug": "DIFLOMOTECAN",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CC[C@@]1(O)CC(=O)OCc2c1cc1n(c2=O)Cc2cc3cc(F)c(F)cc3nc2-1",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2, with 1 investigational indication.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 398.37,
+        "logp": 2.75,
+        "hbd": 1,
+        "hba": 5,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 81.42,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 1,
+        "fraction_csp3": 0.286,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 29,
+        "molar_refractivity": 99.06,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "target": "TOP1",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=DIFLOMOTECAN",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=DIFLOMOTECAN",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=DIFLOMOTECAN"
+      }
+    },
+    {
+      "drug": "TOPOTECAN",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CC[C@@]1(O)C(=O)OCc2c1cc1n(c2=O)Cc2cc3c(CN(C)C)c(O)ccc3nc2-1",
+      "phase": "APPROVAL",
+      "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 5 approved and 22 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 421.45,
+        "logp": 1.85,
+        "hbd": 2,
+        "hba": 7,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 104.89,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 3,
+        "fraction_csp3": 0.348,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 31,
+        "molar_refractivity": 113.58,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 1,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "PAINS",
+            "name": "mannich_A(296)",
+            "description": "Pan-assay interference compound — may cause false positives in HTS"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "TOP1",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=TOPOTECAN",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=TOPOTECAN",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=TOPOTECAN"
+      }
+    },
+    {
+      "drug": "AR-67",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CC[C@@]1(O)C(=O)OCc2c1cc1n(c2=O)Cc2c-1nc1ccc(O)cc1c2[Si](C)(C)C(C)(C)C",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 5 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 478.62,
+        "logp": 3.5,
+        "hbd": 2,
+        "hba": 6,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 101.65,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 2,
+        "fraction_csp3": 0.423,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 34,
+        "molar_refractivity": 133.02,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": true,
+        "drug_score": "4/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "heavy_metal",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "TOP1",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=AR-67",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=AR-67",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=AR-67"
+      }
+    },
+    {
+      "drug": "CAMPTOTHECIN-20-O-PROPIONATE",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CCC(=O)O[C@]1(CC)C(=O)OCc2c1cc1n(c2=O)Cc2cc3ccccc3nc2-1",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 3 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 404.42,
+        "logp": 3.04,
+        "hbd": 0,
+        "hba": 6,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 87.49,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 3,
+        "fraction_csp3": 0.304,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 30,
+        "molar_refractivity": 108.69,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "target": "TOP1",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CAMPTOTHECIN-20-O-PROPIONATE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CAMPTOTHECIN-20-O-PROPIONATE",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CAMPTOTHECIN-20-O-PROPIONATE"
+      }
+    },
+    {
+      "drug": "CROLIBULIN",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "COc1cc([C@H]2C(C#N)=C(N)Oc3c2ccc(N)c3N)cc(Br)c1OC",
+      "phase": "PHASE_1_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 1 2, with 1 investigational indication.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 417.26,
+        "logp": 2.85,
+        "hbd": 3,
+        "hba": 7,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 129.54,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 3,
+        "fraction_csp3": 0.167,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 26,
+        "molar_refractivity": 101.81,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": false,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "aniline",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aromatic_primary_amine",
+            "description": "Potential AMES mutagenicity: Aromatic primary amine detected"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "TUBB2B",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CROLIBULIN",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CROLIBULIN",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CROLIBULIN"
+      }
+    },
+    {
+      "drug": "COLCHICINE",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "COc1cc2c(c(OC)c1OC)-c1ccc(OC)c(=O)cc1[C@@H](NC(C)=O)CC2",
+      "phase": "APPROVAL",
+      "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for gout and familial mediterranean fever and 43 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 399.44,
+        "logp": 2.87,
+        "hbd": 1,
+        "hba": 6,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 83.09,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 5,
+        "fraction_csp3": 0.364,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 29,
+        "molar_refractivity": 109.23,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "target": "TUBB2B",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=COLCHICINE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=COLCHICINE",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=COLCHICINE"
+      }
+    },
+    {
+      "drug": "INDIBULIN",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "O=C(Nc1ccncc1)C(=O)c1cn(Cc2ccc(Cl)cc2)c2ccccc12",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 3 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 389.84,
+        "logp": 4.56,
+        "hbd": 1,
+        "hba": 3,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 63.99,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 5,
+        "fraction_csp3": 0.045,
+        "num_aromatic_rings": 4,
+        "heavy_atom_count": 28,
+        "molar_refractivity": 109.69,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "diketo_group",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=4.6 > 3.7, MW=390 > 350)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "TUBB2B",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=INDIBULIN",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=INDIBULIN",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=INDIBULIN"
+      }
+    },
+    {
+      "drug": "PLINABULIN",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CC(C)(C)c1[nH]cnc1/C=c1\\[nH]c(=O)/c(=C/c2ccccc2)[nH]c1=O",
+      "phase": "PHASE_3",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 3 (across all indications), with 6 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 336.4,
+        "logp": 0.74,
+        "hbd": 3,
+        "hba": 3,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 94.4,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 2,
+        "fraction_csp3": 0.211,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 25,
+        "molar_refractivity": 97.8,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "target": "TUBB3",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=PLINABULIN",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=PLINABULIN",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=PLINABULIN"
+      }
+    },
+    {
+      "drug": "VERUBULIN",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "COc1ccc(N(C)c2nc(C)nc3ccccc23)cc1.Cl",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 3 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 315.8,
+        "logp": 4.14,
+        "hbd": 0,
+        "hba": 4,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 38.25,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 3,
+        "fraction_csp3": 0.176,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 22,
+        "molar_refractivity": 92.58,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "target": "TUBB3",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=VERUBULIN",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=VERUBULIN",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=VERUBULIN"
+      }
+    },
+    {
+      "drug": "SAR-566658",
+      "drug_type": "unknown",
+      "category": "small_molecules",
+      "smiles": null,
+      "phase": "PHASE_2",
+      "description": "Unknown drug with a maximum clinical stage of Phase 2 (across all indications), with 3 investigational indications.",
+      "source": "opentargets",
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null,
+      "target": "TUBB3",
+      "source_type": "host_drug",
+      "references": {
+        "opentargets_search": "https://platform.opentargets.org/search?q=SAR-566658&page=1&entities=drug",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=SAR-566658",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=SAR-566658"
+      }
+    }
+  ],
+  "peptides": [
+    {
+      "drug": "PEGFILGRASTIM",
+      "drug_type": "biological",
+      "category": "peptides",
+      "description": "Given subcutaneously",
+      "phase": 2,
+      "smiles": null,
+      "source": "clinicaltrials.gov",
+      "source_type": "clinical_trial",
+      "trial_status": "TERMINATED",
+      "references": {
+        "nct_id": "NCT00679029",
+        "clinicaltrials_url": "https://clinicaltrials.gov/study/NCT00679029",
+        "trial_title": "Chemotherapy & Bevacizumab for Human Epidermal Growth Factor Receptor 2 (HER2)/Neu-Negative Stage II/III Breast Cancer",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=PEGFILGRASTIM",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=PEGFILGRASTIM"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    }
+  ],
+  "antibodies_nanobodies": [
+    {
+      "drug": "LABETUZUMAB GOVITECAN",
+      "drug_type": "antibody drug conjugate",
+      "category": "antibodies_nanobodies",
+      "smiles": null,
+      "phase": "PHASE_2",
+      "description": "Antibody drug conjugate drug with a maximum clinical stage of Phase 2 (across all indications), with 2 investigational indications.",
+      "source": "opentargets",
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null,
+      "target": "TOP1",
+      "source_type": "host_drug",
+      "references": {
+        "opentargets_search": "https://platform.opentargets.org/search?q=LABETUZUMAB+GOVITECAN&page=1&entities=drug",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=LABETUZUMAB+GOVITECAN",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=LABETUZUMAB+GOVITECAN"
+      }
+    },
+    {
+      "drug": "DENINTUZUMAB MAFODOTIN",
+      "drug_type": "antibody drug conjugate",
+      "category": "antibodies_nanobodies",
+      "smiles": null,
+      "phase": "PHASE_2",
+      "description": "Antibody drug conjugate drug with a maximum clinical stage of Phase 2 (across all indications), with 2 investigational indications.",
+      "source": "opentargets",
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null,
+      "target": "TUBB2B",
+      "source_type": "host_drug",
+      "references": {
+        "opentargets_search": "https://platform.opentargets.org/search?q=DENINTUZUMAB+MAFODOTIN&page=1&entities=drug",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=DENINTUZUMAB+MAFODOTIN",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=DENINTUZUMAB+MAFODOTIN"
+      }
+    },
+    {
+      "drug": "BELANTAMAB MAFODOTIN",
+      "drug_type": "antibody drug conjugate",
+      "category": "antibodies_nanobodies",
+      "smiles": null,
+      "phase": "APPROVAL",
+      "description": "Antibody drug conjugate drug with a maximum clinical stage of Approval (across all indications), with an approval for neoplasm and multiple myeloma and 2 investigational indications.",
+      "source": "opentargets",
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null,
+      "target": "TUBB2B",
+      "source_type": "host_drug",
+      "references": {
+        "opentargets_search": "https://platform.opentargets.org/search?q=BELANTAMAB+MAFODOTIN&page=1&entities=drug",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=BELANTAMAB+MAFODOTIN",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=BELANTAMAB+MAFODOTIN"
+      }
+    },
+    {
+      "drug": "ANETUMAB RAVTANSINE",
+      "drug_type": "antibody drug conjugate",
+      "category": "antibodies_nanobodies",
+      "smiles": null,
+      "phase": "PHASE_2",
+      "description": "Antibody drug conjugate drug with a maximum clinical stage of Phase 2 (across all indications), with 7 investigational indications.",
+      "source": "opentargets",
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null,
+      "target": "TUBB3",
+      "source_type": "host_drug",
+      "references": {
+        "opentargets_search": "https://platform.opentargets.org/search?q=ANETUMAB+RAVTANSINE&page=1&entities=drug",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=ANETUMAB+RAVTANSINE",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=ANETUMAB+RAVTANSINE"
+      }
+    }
+  ],
+  "vaccines": [
+    {
+      "drug": "HER-2/NEU PEPTIDE VACCINE",
+      "drug_type": "biological",
+      "category": "vaccines",
+      "description": "Given intradermally",
+      "phase": 1,
+      "smiles": null,
+      "source": "clinicaltrials.gov",
+      "source_type": "clinical_trial",
+      "trial_status": "WITHDRAWN",
+      "references": {
+        "nct_id": "NCT01219907",
+        "clinicaltrials_url": "https://clinicaltrials.gov/study/NCT01219907",
+        "trial_title": "Ex Vivo-Expanded HER2-Specific T Cells and Cyclophosphamide After Vaccine Therapy in Treating Patients With HER2-Positive Stage IV Breast Cancer",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=HER-2/NEU+PEPTIDE+VACCINE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=HER-2/NEU+PEPTIDE+VACCINE"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    },
+    {
+      "drug": "BVAC-B",
+      "drug_type": "biological",
+      "category": "vaccines",
+      "description": "Autologous B cell and monocyte presenting HER2/neu antigen",
+      "phase": 1,
+      "smiles": null,
+      "source": "clinicaltrials.gov",
+      "source_type": "clinical_trial",
+      "trial_status": "COMPLETED",
+      "references": {
+        "nct_id": "NCT03425773",
+        "clinicaltrials_url": "https://clinicaltrials.gov/study/NCT03425773",
+        "trial_title": "Safety and Tolerability Evaluation Study of BVAC-B in Patients With HER2/Neu(Human Epithelial Growth Factor Receptor 2) Positive Gastric Cancer After Failure to Standard Care",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=BVAC-B",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=BVAC-B"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    }
+  ]
+}

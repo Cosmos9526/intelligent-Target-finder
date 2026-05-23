@@ -1,0 +1,226 @@
+{
+  "small_molecules": [
+    {
+      "drug": "IDASANUTLIN",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "COc1cc(C(=O)O)ccc1NC(=O)[C@@H]1N[C@@H](CC(C)(C)C)[C@](C#N)(c2ccc(Cl)cc2F)[C@H]1c1cccc(Cl)c1F",
+      "phase": "PHASE_3",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 3 (across all indications), with 4 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 616.49,
+        "logp": 6.94,
+        "hbd": 3,
+        "hba": 5,
+        "lipinski_violations": 2,
+        "pass_lipinski": false
+      },
+      "admet": {
+        "tpsa": 111.45,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 7,
+        "fraction_csp3": 0.323,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 42,
+        "molar_refractivity": 156.22,
+        "veber_compliant": true,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "1/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": true,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=6.9 > 3.7, MW=616 > 350)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aromatic_secondary_amine",
+            "description": "Potential AMES mutagenicity: Aromatic secondary amine detected"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=IDASANUTLIN",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=IDASANUTLIN",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=IDASANUTLIN"
+      }
+    },
+    {
+      "drug": "SIREMADLIN",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "COc1ncc(-c2nc3c(n2C(C)C)[C@H](c2ccc(Cl)cc2)N(c2cc(Cl)cn(C)c2=O)C3=O)c(OC)n1.O=C(O)CCC(=O)O",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 5 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 673.51,
+        "logp": 4.63,
+        "hbd": 2,
+        "hba": 9,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 178.97,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 9,
+        "fraction_csp3": 0.3,
+        "num_aromatic_rings": 4,
+        "heavy_atom_count": 46,
+        "molar_refractivity": 168.05,
+        "veber_compliant": false,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "1/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=4.6 > 3.7, MW=674 > 350)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=SIREMADLIN",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=SIREMADLIN",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=SIREMADLIN"
+      }
+    },
+    {
+      "drug": "ALRIZOMADLIN",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CCN1[C@@H](C(=O)NC23CCC(C(=O)O)(CC2)CC3)[C@H](c2cccc(Cl)c2F)[C@]2(C(=O)Nc3cc(Cl)ccc32)C12CCCCC2",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 4 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 642.6,
+        "logp": 6.81,
+        "hbd": 3,
+        "hba": 4,
+        "lipinski_violations": 2,
+        "pass_lipinski": false
+      },
+      "admet": {
+        "tpsa": 98.74,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 5,
+        "fraction_csp3": 0.559,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 44,
+        "molar_refractivity": 166.54,
+        "veber_compliant": true,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "1/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": true,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=6.8 > 3.7, MW=643 > 350)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aromatic_secondary_amine",
+            "description": "Potential AMES mutagenicity: Aromatic secondary amine detected"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=ALRIZOMADLIN",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=ALRIZOMADLIN",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=ALRIZOMADLIN"
+      }
+    },
+    {
+      "drug": "NAVTEMADLIN",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CC(C)[C@@H](CS(=O)(=O)C(C)C)N1C(=O)[C@@](C)(CC(=O)O)C[C@H](c2cccc(Cl)c2)[C@H]1c1ccc(Cl)cc1",
+      "phase": "PHASE_2_3",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2 3 (across all indications), with 8 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 568.56,
+        "logp": 6.38,
+        "hbd": 1,
+        "hba": 4,
+        "lipinski_violations": 2,
+        "pass_lipinski": false
+      },
+      "admet": {
+        "tpsa": 91.75,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 9,
+        "fraction_csp3": 0.5,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 37,
+        "molar_refractivity": 147.76,
+        "veber_compliant": true,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "1/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=6.4 > 3.7, MW=569 > 350)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=NAVTEMADLIN",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=NAVTEMADLIN",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=NAVTEMADLIN"
+      }
+    }
+  ]
+}

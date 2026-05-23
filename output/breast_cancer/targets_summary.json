@@ -1,0 +1,27 @@
+[
+  {
+    "symbol": "BRCA2",
+    "name": "BRCA2 DNA repair associated",
+    "overall_score": "91.8%"
+  },
+  {
+    "symbol": "BRCA1",
+    "name": "BRCA1 DNA repair associated",
+    "overall_score": "90.9%"
+  },
+  {
+    "symbol": "PIK3CA",
+    "name": "phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit alpha",
+    "overall_score": "88.0%"
+  },
+  {
+    "symbol": "PALB2",
+    "name": "partner and localizer of BRCA2",
+    "overall_score": "87.5%"
+  },
+  {
+    "symbol": "CHEK2",
+    "name": "checkpoint kinase 2",
+    "overall_score": "86.8%"
+  }
+]

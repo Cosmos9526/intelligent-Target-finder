@@ -1,0 +1,27 @@
+[
+  {
+    "symbol": "CDKN2A",
+    "name": "cyclin dependent kinase inhibitor 2A",
+    "overall_score": "88.0%"
+  },
+  {
+    "symbol": "BRAF",
+    "name": "B-Raf proto-oncogene, serine/threonine kinase",
+    "overall_score": "85.3%"
+  },
+  {
+    "symbol": "BAP1",
+    "name": "BRCA1 associated deubiquitinase 1",
+    "overall_score": "82.7%"
+  },
+  {
+    "symbol": "PTEN",
+    "name": "phosphatase and tensin homolog",
+    "overall_score": "81.0%"
+  },
+  {
+    "symbol": "MAP2K1",
+    "name": "mitogen-activated protein kinase kinase 1",
+    "overall_score": "80.6%"
+  }
+]

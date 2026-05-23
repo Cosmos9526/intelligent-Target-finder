@@ -1,0 +1,53 @@
+[
+  {
+    "source_type": "human_target",
+    "type": "target",
+    "symbol": "KRAS",
+    "gene": "KRAS",
+    "uniprot_id": "P01116",
+    "pdb_count": 487,
+    "structures": [
+      {
+        "id": "4DSO",
+        "title": "Small-molecule ligands bind to a distinct pocket in Ras and inhibit SOS-mediated nucleotide exchange activity",
+        "method": "X-RAY DIFFRACTION",
+        "resolution": 1.85
+      },
+      {
+        "id": "4DSN",
+        "title": "Small-molecule ligands bind to a distinct pocket in Ras and inhibit SOS-mediated nucleotide exchange activity",
+        "method": "X-RAY DIFFRACTION",
+        "resolution": 2.03
+      },
+      {
+        "id": "4DST",
+        "title": "Small-molecule ligands bind to a distinct pocket in Ras and inhibit SOS-mediated nucleotide exchange activity",
+        "method": "X-RAY DIFFRACTION",
+        "resolution": 2.3
+      },
+      {
+        "id": "3GFT",
+        "title": "Human K-Ras (Q61H) in complex with a GTP analogue",
+        "method": "X-RAY DIFFRACTION",
+        "resolution": 2.27
+      },
+      {
+        "id": "2MSC",
+        "title": "NMR data-driven model of GTPase KRas-GDP tethered to a lipid-bilayer nanodisc",
+        "method": "SOLUTION NMR",
+        "resolution": -1.0
+      }
+    ],
+    "sequences": {
+      "pdb": {
+        "4DSN": "GSTEYKLVVVGADGVGKSALTIQLIQNHFVDEYDPTIEDSYRKQVVIDGETCLLDILDTAGQEEYSAMRDQYMRTGEGFLCVFAINNTKSFEDIHHYREQIKRVKDSEDVPMVLVGNKCDLPSRTVDTKQAQDLARSYGIPFIETSAKTRQGVDDAFYTLVREIRKHKEKMSKDGKKKKKKSKTKCVIM",
+        "2MSC": "GSMTEYKLVVVGAGGVGKSALTIQLIQNHFVDEYDPTIEDSYRKQVVIDGETCLLDILDTAGQEEYSAMRDQYMRTGEGFLCVFAINNTKSFEDIHHYREQIKRVKDSEDVPMVLVGNKCDLPSRTVDTKQAQDLARSYGIPFIETSAKTRQGVDDAFYTLVREIRKHKEKMSKDGKKKKKKSKTKC",
+        "3GFT": "MHHHHHHSSGRENLYFQGMTEYKLVVVGAGGVGKSALTIQLIQNHFVDEYDPTIEDSYRKQVVIDGETCLLDILDTAGHEEYSAMRDQYMRTGEGFLCVFAINNTKSFEDIHHYREQIKRVKDSEDVPMVLVGNKCDLPSRTVDTKQAQDLARSYGIPFIETSAKTRQGVDDAFYTLVREIRKHKEK",
+        "4DSO": "GSTEYKLVVVGADGVGKSALTIQLIQNHFVDEYDPTIEDSYRKQVVIDGETCLLDILDTAGQEEYSAMRDQYMRTGEGFLCVFAINNTKSFEDIHHYREQIKRVKDSEDVPMVLVGNKCDLPSRTVDTKQAQDLARSYGIPFIETSAKTRQGVDDAFYTLVREIRKHKEKMSKDGKKKKKKSKTKCVIM",
+        "4DST": "GSTEYKLVVVGADGVGKSALTIQLIQNHFVDEYDPTIEDSYRKQVVIDGETCLLDILDTAGQEEYSAMRDQYMRTGEGFLCVFAINNTKSFEDIHHYREQIKRVKDSEDVPMVLVGNKCDLPSRTVDTKQAQDLARSYGIPFIETSAKTRQGVDDAFYTLVREIRKHKEKMSKDGKKKKKKSKTKCVIM"
+      },
+      "uniprot": "MTEYKLVVVGAGGVGKSALTIQLIQNHFVDEYDPTIEDSYRKQVVIDGETCLLDILDTAGQEEYSAMRDQYMRTGEGFLCVFAINNTKSFEDIHHYREQIKRVKDSEDVPMVLVGNKCDLPSRTVDTKQAQDLARSYGIPFIETSAKTRQRVEDAFYTLVREIRQYRLKKISKEEKTPGCVKIKKCIIM"
+    },
+    "alphafold_url": "https://alphafold.ebi.ac.uk/entry/P01116"
+  }
+]

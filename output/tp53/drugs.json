@@ -1,0 +1,456 @@
+{
+  "small_molecules": [
+    {
+      "drug": "NAVTEMADLIN",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CC(C)[C@@H](CS(=O)(=O)C(C)C)N1C(=O)[C@@](C)(CC(=O)O)C[C@H](c2cccc(Cl)c2)[C@H]1c1ccc(Cl)cc1",
+      "phase": "PHASE_2_3",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2 3 (across all indications), with 8 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 568.56,
+        "logp": 6.38,
+        "hbd": 1,
+        "hba": 4,
+        "lipinski_violations": 2,
+        "pass_lipinski": false
+      },
+      "admet": {
+        "tpsa": 91.75,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 9,
+        "fraction_csp3": 0.5,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 37,
+        "molar_refractivity": 147.76,
+        "veber_compliant": true,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "1/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=6.4 > 3.7, MW=569 > 350)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=NAVTEMADLIN",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=NAVTEMADLIN",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=NAVTEMADLIN"
+      }
+    },
+    {
+      "drug": "CENERSEN",
+      "drug_type": "oligonucleotide",
+      "category": "small_molecules",
+      "smiles": null,
+      "phase": "PHASE_2",
+      "description": "Oligonucleotide drug with a maximum clinical stage of Phase 2, with 1 investigational indication.",
+      "source": "opentargets",
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null,
+      "source_type": "host_drug",
+      "references": {
+        "opentargets_search": "https://platform.opentargets.org/search?q=CENERSEN&page=1&entities=drug",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CENERSEN",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CENERSEN"
+      }
+    },
+    {
+      "drug": "SIREMADLIN",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "COc1ncc(-c2nc3c(n2C(C)C)[C@H](c2ccc(Cl)cc2)N(c2cc(Cl)cn(C)c2=O)C3=O)c(OC)n1.O=C(O)CCC(=O)O",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 5 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 673.51,
+        "logp": 4.63,
+        "hbd": 2,
+        "hba": 9,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 178.97,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 9,
+        "fraction_csp3": 0.3,
+        "num_aromatic_rings": 4,
+        "heavy_atom_count": 46,
+        "molar_refractivity": 168.05,
+        "veber_compliant": false,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "1/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=4.6 > 3.7, MW=674 > 350)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=SIREMADLIN",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=SIREMADLIN",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=SIREMADLIN"
+      }
+    },
+    {
+      "drug": "IDASANUTLIN",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "COc1cc(C(=O)O)ccc1NC(=O)[C@@H]1N[C@@H](CC(C)(C)C)[C@](C#N)(c2ccc(Cl)cc2F)[C@H]1c1cccc(Cl)c1F",
+      "phase": "PHASE_3",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 3 (across all indications), with 4 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 616.49,
+        "logp": 6.94,
+        "hbd": 3,
+        "hba": 5,
+        "lipinski_violations": 2,
+        "pass_lipinski": false
+      },
+      "admet": {
+        "tpsa": 111.45,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 7,
+        "fraction_csp3": 0.323,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 42,
+        "molar_refractivity": 156.22,
+        "veber_compliant": true,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "1/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": true,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=6.9 > 3.7, MW=616 > 350)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aromatic_secondary_amine",
+            "description": "Potential AMES mutagenicity: Aromatic secondary amine detected"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=IDASANUTLIN",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=IDASANUTLIN",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=IDASANUTLIN"
+      }
+    },
+    {
+      "drug": "TEPRASIRAN",
+      "drug_type": "oligonucleotide",
+      "category": "small_molecules",
+      "smiles": null,
+      "phase": "PHASE_3",
+      "description": "Oligonucleotide drug with a maximum clinical stage of Phase 3 (across all indications), with 2 investigational indications.",
+      "source": "opentargets",
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null,
+      "source_type": "host_drug",
+      "references": {
+        "opentargets_search": "https://platform.opentargets.org/search?q=TEPRASIRAN&page=1&entities=drug",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=TEPRASIRAN",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=TEPRASIRAN"
+      }
+    }
+  ],
+  "supplements": [
+    {
+      "drug": "CURCUMIN",
+      "description": "Clinical studies suggest curcumin can modulate cellular pathways, including those involving TP53, influencing cell cycle arrest and apoptosis in various cancers.",
+      "phase": null,
+      "category": "supplements",
+      "drug_type": "supplement",
+      "source": "gemini",
+      "source_type": "ai_discovered",
+      "smiles": "COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O",
+      "references": {
+        "pubmed_search": "https://pubmed.ncbi.nlm.nih.gov/?term=CURCUMIN+TP53",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CURCUMIN",
+        "pubchem_cid": 969516,
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/969516",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CURCUMIN",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CURCUMIN"
+      },
+      "lipinski": {
+        "mw": 368.39,
+        "logp": 3.37,
+        "hbd": 2,
+        "hba": 6,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 93.06,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 8,
+        "fraction_csp3": 0.143,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 27,
+        "molar_refractivity": 102.02,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 2,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "beta-keto/anhydride",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "Michael_acceptor_1",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      }
+    },
+    {
+      "drug": "RESVERATROL",
+      "description": "Clinical research indicates resveratrol can activate TP53 and induce apoptosis in cancer cells, contributing to its potential anti-cancer effects investigated in human studies.",
+      "phase": null,
+      "category": "supplements",
+      "drug_type": "supplement",
+      "source": "gemini",
+      "source_type": "ai_discovered",
+      "smiles": "Oc1ccc(/C=C/c2cc(O)cc(O)c2)cc1",
+      "references": {
+        "pubmed_search": "https://pubmed.ncbi.nlm.nih.gov/?term=RESVERATROL+TP53",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=RESVERATROL",
+        "pubchem_cid": 445154,
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/445154",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=RESVERATROL",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=RESVERATROL"
+      },
+      "lipinski": {
+        "mw": 228.25,
+        "logp": 2.97,
+        "hbd": 3,
+        "hba": 3,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 60.69,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 2,
+        "fraction_csp3": 0.0,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 17,
+        "molar_refractivity": 66.81,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": true,
+        "drug_score": "4/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "stilbene",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      }
+    },
+    {
+      "drug": "VITAMIN D",
+      "description": "Clinical evidence suggests Vitamin D can modulate TP53 expression and activity, influencing cell differentiation and apoptosis in cancer prevention and treatment strategies.",
+      "phase": null,
+      "category": "supplements",
+      "drug_type": "supplement",
+      "source": "gemini",
+      "source_type": "ai_discovered",
+      "smiles": "C=C1CC[C@H](O)C/C1=C/C=C1\\CCC[C@]2(C)[C@@H]([C@H](C)/C=C/[C@H](C)C(C)C)CC[C@@H]12",
+      "references": {
+        "pubmed_search": "https://pubmed.ncbi.nlm.nih.gov/?term=VITAMIN+D+TP53",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=VITAMIN+D",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=VITAMIN+D",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=VITAMIN+D"
+      },
+      "lipinski": {
+        "mw": 396.66,
+        "logp": 7.64,
+        "hbd": 1,
+        "hba": 1,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 20.23,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 5,
+        "fraction_csp3": 0.714,
+        "num_aromatic_rings": 0,
+        "heavy_atom_count": 29,
+        "molar_refractivity": 125.64,
+        "veber_compliant": true,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "2/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "isolated_alkene",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=7.6 > 3.7, MW=397 > 350)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      }
+    },
+    {
+      "drug": "GREEN TEA EXTRACT (EGCG)",
+      "description": "Clinical investigations have shown EGCG can activate TP53 and induce apoptosis in cancer cells, supporting its role in cancer prevention and therapy explored in human trials.",
+      "phase": null,
+      "category": "supplements",
+      "drug_type": "supplement",
+      "source": "gemini",
+      "source_type": "ai_discovered",
+      "smiles": "CC1(C)C(/C=C/C=C/C=C/C=C2\\N(CCCCS(=O)(=O)[O-])c3ccc4ccccc4c3C2(C)C)=[N+](CCCCS(=O)(=O)[O-])c2ccc3ccccc3c21.[Na+]",
+      "references": {
+        "pubmed_search": "https://pubmed.ncbi.nlm.nih.gov/?term=GREEN+TEA+EXTRACT+(EGCG)+TP53",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=GREEN+TEA+EXTRACT+(EGCG)",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=GREEN+TEA+EXTRACT+(EGCG)",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=GREEN+TEA+EXTRACT+(EGCG)"
+      },
+      "lipinski": {
+        "mw": 774.98,
+        "logp": 5.37,
+        "hbd": 0,
+        "hba": 7,
+        "lipinski_violations": 2,
+        "pass_lipinski": false
+      },
+      "admet": {
+        "tpsa": 120.65,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 14,
+        "fraction_csp3": 0.326,
+        "num_aromatic_rings": 4,
+        "heavy_atom_count": 54,
+        "molar_refractivity": 214.19,
+        "veber_compliant": false,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "1/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 4,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "Aliphatic_long_chain",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "polyene",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "quaternary_nitrogen_1",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "Sulfonic_acid_2",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=5.4 > 3.7, MW=775 > 350)"
+          }
+        ],
+        "risk_level": "High",
+        "is_clean": false
+      }
+    }
+  ]
+}

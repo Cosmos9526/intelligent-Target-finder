@@ -1,0 +1,867 @@
+{
+  "small_molecules": [
+    {
+      "drug": "CHEMBL220150",
+      "drug_type": "unknown",
+      "category": "small_molecules",
+      "smiles": "O=C(NN1C(=O)[C@@H]2C3C=CC(C4CC43)[C@@H]2C1=O)c1ccncc1",
+      "phase": null,
+      "description": "",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 309.32,
+        "logp": 0.78,
+        "hbd": 1,
+        "hba": 4,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 79.37,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 2,
+        "fraction_csp3": 0.412,
+        "num_aromatic_rings": 1,
+        "heavy_atom_count": 23,
+        "molar_refractivity": 78.25,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 2,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "isolated_alkene",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "phthalimide",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "antiviral_compound",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CHEMBL220150",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CHEMBL220150",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CHEMBL220150"
+      }
+    },
+    {
+      "drug": "CHEMBL219691",
+      "drug_type": "unknown",
+      "category": "small_molecules",
+      "smiles": "O=C(NN1C(=O)[C@@H]2C3C=CC(C4CC43)[C@@H]2C1=O)c1ccccc1Br",
+      "phase": null,
+      "description": "",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 387.23,
+        "logp": 2.15,
+        "hbd": 1,
+        "hba": 3,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 66.48,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 2,
+        "fraction_csp3": 0.389,
+        "num_aromatic_rings": 1,
+        "heavy_atom_count": 24,
+        "molar_refractivity": 88.16,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 2,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "isolated_alkene",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "phthalimide",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "antiviral_compound",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CHEMBL219691",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CHEMBL219691",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CHEMBL219691"
+      }
+    },
+    {
+      "drug": "CHEMBL220610",
+      "drug_type": "unknown",
+      "category": "small_molecules",
+      "smiles": "O=C(NN1C(=O)[C@@H]2C3C=CC(C4CC43)[C@@H]2C1=O)c1ccc(Br)cc1",
+      "phase": null,
+      "description": "",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 387.23,
+        "logp": 2.15,
+        "hbd": 1,
+        "hba": 3,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 66.48,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 2,
+        "fraction_csp3": 0.389,
+        "num_aromatic_rings": 1,
+        "heavy_atom_count": 24,
+        "molar_refractivity": 88.16,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 2,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "isolated_alkene",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "phthalimide",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "antiviral_compound",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CHEMBL220610",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CHEMBL220610",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CHEMBL220610"
+      }
+    },
+    {
+      "drug": "CHEMBL375768",
+      "drug_type": "unknown",
+      "category": "small_molecules",
+      "smiles": "O=C(NN1C(=O)[C@@H]2C3CCC(C4CC43)[C@@H]2C1=O)c1ccc(C(F)(F)F)cc1",
+      "phase": null,
+      "description": "",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 378.35,
+        "logp": 2.63,
+        "hbd": 1,
+        "hba": 3,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 66.48,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 2,
+        "fraction_csp3": 0.526,
+        "num_aromatic_rings": 1,
+        "heavy_atom_count": 27,
+        "molar_refractivity": 85.55,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "phthalimide",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "antiviral_compound",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CHEMBL375768",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CHEMBL375768",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CHEMBL375768"
+      }
+    },
+    {
+      "drug": "CHEMBL221054",
+      "drug_type": "unknown",
+      "category": "small_molecules",
+      "smiles": "O=C(NN1C(=O)[C@@H]2C3C=CC(C4CC43)[C@@H]2C1=O)c1ccc(C(F)(F)F)cc1",
+      "phase": null,
+      "description": "",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 376.33,
+        "logp": 2.4,
+        "hbd": 1,
+        "hba": 3,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 66.48,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 2,
+        "fraction_csp3": 0.421,
+        "num_aromatic_rings": 1,
+        "heavy_atom_count": 27,
+        "molar_refractivity": 85.46,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 2,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "isolated_alkene",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "phthalimide",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "antiviral_compound",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CHEMBL221054",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CHEMBL221054",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CHEMBL221054"
+      }
+    },
+    {
+      "drug": "TECOVIRIMAT",
+      "drug_type": "unknown",
+      "category": "small_molecules",
+      "smiles": "O=C(NN1C(=O)[C@@H]2[C@@H]3C=C[C@@H]([C@H]4C[C@@H]34)[C@@H]2C1=O)c1ccc(C(F)(F)F)cc1",
+      "phase": null,
+      "description": "",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 376.33,
+        "logp": 2.4,
+        "hbd": 1,
+        "hba": 3,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 66.48,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 2,
+        "fraction_csp3": 0.421,
+        "num_aromatic_rings": 1,
+        "heavy_atom_count": 27,
+        "molar_refractivity": 85.46,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 2,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "isolated_alkene",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "phthalimide",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "antiviral_compound",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=TECOVIRIMAT",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=TECOVIRIMAT",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=TECOVIRIMAT"
+      }
+    },
+    {
+      "drug": "CHEMBL4863477",
+      "drug_type": "unknown",
+      "category": "small_molecules",
+      "smiles": "Cc1nc2c3cc(-c4ccncc4C)c(Cl)cc3[nH]c(=O)n2n1",
+      "phase": null,
+      "description": "",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 325.76,
+        "logp": 2.9,
+        "hbd": 1,
+        "hba": 4,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 75.94,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 1,
+        "fraction_csp3": 0.125,
+        "num_aromatic_rings": 4,
+        "heavy_atom_count": 23,
+        "molar_refractivity": 88.83,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "source_type": "antiviral_compound",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CHEMBL4863477",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CHEMBL4863477",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CHEMBL4863477"
+      }
+    },
+    {
+      "drug": "CHEMBL4848599",
+      "drug_type": "unknown",
+      "category": "small_molecules",
+      "smiles": "Cc1cnccc1-c1cc2c(cc1Cl)[nH]c(=O)n1nc(CNC(=O)c3ccc(-c4c5ccc(=O)cc-5oc5cc(O)ccc45)c(C(=O)O)c3)nc21",
+      "phase": null,
+      "description": "",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 699.08,
+        "logp": 5.81,
+        "hbd": 4,
+        "hba": 9,
+        "lipinski_violations": 2,
+        "pass_lipinski": false
+      },
+      "admet": {
+        "tpsa": 192.78,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 6,
+        "fraction_csp3": 0.054,
+        "num_aromatic_rings": 6,
+        "heavy_atom_count": 51,
+        "molar_refractivity": 188.43,
+        "veber_compliant": false,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "0/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "Polycyclic_aromatic_hydrocarbon_2",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=5.8 > 3.7, MW=699 > 350)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "antiviral_compound",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CHEMBL4848599",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CHEMBL4848599",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CHEMBL4848599"
+      }
+    },
+    {
+      "drug": "CHEMBL4873902",
+      "drug_type": "unknown",
+      "category": "small_molecules",
+      "smiles": "CS(=O)(=O)Nc1ccc(-c2cc3c(cc2Cl)[nH]c(=O)n2nc(CNC(=S)Nc4ccc(-c5c6ccc(=O)cc-6oc6cc(O)ccc56)c(C(=O)O)c4)nc32)c(Cl)c1",
+      "phase": null,
+      "description": "",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 842.7,
+        "logp": 6.68,
+        "hbd": 6,
+        "hba": 10,
+        "lipinski_violations": 3,
+        "pass_lipinski": false
+      },
+      "admet": {
+        "tpsa": 221.02,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 8,
+        "fraction_csp3": 0.053,
+        "num_aromatic_rings": 6,
+        "heavy_atom_count": 57,
+        "molar_refractivity": 221.26,
+        "veber_compliant": false,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "0/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 2,
+        "herg_risk": true,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "Polycyclic_aromatic_hydrocarbon_2",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "Thiocarbonyl_group",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=6.7 > 3.7, MW=843 > 350)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aromatic_secondary_amine",
+            "description": "Potential AMES mutagenicity: Aromatic secondary amine detected"
+          }
+        ],
+        "risk_level": "High",
+        "is_clean": false
+      },
+      "source_type": "antiviral_compound",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CHEMBL4873902",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CHEMBL4873902",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CHEMBL4873902"
+      }
+    },
+    {
+      "drug": "CHEMBL4859588",
+      "drug_type": "unknown",
+      "category": "small_molecules",
+      "smiles": "Cc1nc2c3cc(-c4ccccc4C)c(Cl)cc3[nH]c(=O)n2n1",
+      "phase": null,
+      "description": "",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 324.77,
+        "logp": 3.51,
+        "hbd": 1,
+        "hba": 3,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 63.05,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 1,
+        "fraction_csp3": 0.118,
+        "num_aromatic_rings": 4,
+        "heavy_atom_count": 23,
+        "molar_refractivity": 91.03,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "source_type": "antiviral_compound",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CHEMBL4859588",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CHEMBL4859588",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CHEMBL4859588"
+      }
+    },
+    {
+      "drug": "CHEMBL4860976",
+      "drug_type": "unknown",
+      "category": "small_molecules",
+      "smiles": "Cc1nc2c3cc(-c4ccncc4)c(Cl)cc3[nH]c(=O)n2n1",
+      "phase": null,
+      "description": "",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 311.73,
+        "logp": 2.59,
+        "hbd": 1,
+        "hba": 4,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 75.94,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 1,
+        "fraction_csp3": 0.067,
+        "num_aromatic_rings": 4,
+        "heavy_atom_count": 22,
+        "molar_refractivity": 84.09,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "source_type": "antiviral_compound",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CHEMBL4860976",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CHEMBL4860976",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CHEMBL4860976"
+      }
+    },
+    {
+      "drug": "CHEMBL4874818",
+      "drug_type": "unknown",
+      "category": "small_molecules",
+      "smiles": "COc1cnccc1-c1cc2c(cc1Cl)[nH]c(=O)n1nc(C)nc21",
+      "phase": null,
+      "description": "",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 341.76,
+        "logp": 2.6,
+        "hbd": 1,
+        "hba": 5,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 85.17,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 2,
+        "fraction_csp3": 0.125,
+        "num_aromatic_rings": 4,
+        "heavy_atom_count": 24,
+        "molar_refractivity": 90.64,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "source_type": "antiviral_compound",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CHEMBL4874818",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CHEMBL4874818",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CHEMBL4874818"
+      }
+    },
+    {
+      "drug": "CHEMBL4851756",
+      "drug_type": "unknown",
+      "category": "small_molecules",
+      "smiles": "Cc1nc2c3cc(-c4cccc5[nH]ccc45)c(Cl)cc3[nH]c(=O)n2n1",
+      "phase": null,
+      "description": "",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 349.78,
+        "logp": 3.68,
+        "hbd": 2,
+        "hba": 3,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 78.84,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 1,
+        "fraction_csp3": 0.056,
+        "num_aromatic_rings": 5,
+        "heavy_atom_count": 25,
+        "molar_refractivity": 98.15,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "source_type": "antiviral_compound",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CHEMBL4851756",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CHEMBL4851756",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CHEMBL4851756"
+      }
+    },
+    {
+      "drug": "CHEMBL4872496",
+      "drug_type": "unknown",
+      "category": "small_molecules",
+      "smiles": "Cc1nc2c3cc(-c4ccnc5[nH]ccc45)c(Cl)cc3[nH]c(=O)n2n1",
+      "phase": null,
+      "description": "",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 350.77,
+        "logp": 3.08,
+        "hbd": 2,
+        "hba": 4,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 91.73,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 1,
+        "fraction_csp3": 0.059,
+        "num_aromatic_rings": 5,
+        "heavy_atom_count": 25,
+        "molar_refractivity": 95.95,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "source_type": "antiviral_compound",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CHEMBL4872496",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CHEMBL4872496",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CHEMBL4872496"
+      }
+    },
+    {
+      "drug": "CHEMBL4876721",
+      "drug_type": "unknown",
+      "category": "small_molecules",
+      "smiles": "Cc1nc2c3cc(-c4c(C)ccc5[nH]ncc45)c(Cl)cc3[nH]c(=O)n2n1",
+      "phase": null,
+      "description": "",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 364.8,
+        "logp": 3.38,
+        "hbd": 2,
+        "hba": 4,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 91.73,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 1,
+        "fraction_csp3": 0.111,
+        "num_aromatic_rings": 5,
+        "heavy_atom_count": 26,
+        "molar_refractivity": 100.69,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "source_type": "antiviral_compound",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CHEMBL4876721",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CHEMBL4876721",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CHEMBL4876721"
+      }
+    }
+  ],
+  "vaccines": [
+    {
+      "drug": "JYNNEOS (LIQUID FORMULATION)",
+      "drug_type": "biological",
+      "category": "vaccines",
+      "description": "Two doses of attenuated live virus smallpox vaccine (JYNNEOS liquid formulation) administered on days 0 and 28 via subcutaneous injection (deltoid) (1 x 10\\^8 Tissue Culture Infectious Dose 50 \\[TCID5",
+      "phase": 3,
+      "smiles": null,
+      "source": "clinicaltrials.gov",
+      "source_type": "clinical_trial",
+      "trial_status": "ACTIVE_NOT_RECRUITING",
+      "references": {
+        "nct_id": "NCT02977715",
+        "clinicaltrials_url": "https://clinicaltrials.gov/study/NCT02977715",
+        "trial_title": "JYNNEOS Smallpox Vaccine in Adult Healthcare Personnel at Risk for Mpox in the Democratic Republic of the Congo",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=JYNNEOS+(LIQUID+FORMULATION)",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=JYNNEOS+(LIQUID+FORMULATION)"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    },
+    {
+      "drug": "JYNNEOS (LYOPHILIZED FORMULATION)",
+      "drug_type": "biological",
+      "category": "vaccines",
+      "description": "Two doses of attenuated live virus smallpox vaccine (JYNNEOS lyophilized formulation) administered on days 0 and 28 via subcutaneous injection (deltoid) (1 x 10\\^8 Tissue Culture Infectious Dose 50 \\[",
+      "phase": 3,
+      "smiles": null,
+      "source": "clinicaltrials.gov",
+      "source_type": "clinical_trial",
+      "trial_status": "ACTIVE_NOT_RECRUITING",
+      "references": {
+        "nct_id": "NCT02977715",
+        "clinicaltrials_url": "https://clinicaltrials.gov/study/NCT02977715",
+        "trial_title": "JYNNEOS Smallpox Vaccine in Adult Healthcare Personnel at Risk for Mpox in the Democratic Republic of the Congo",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=JYNNEOS+(LYOPHILIZED+FORMULATION)",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=JYNNEOS+(LYOPHILIZED+FORMULATION)"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    },
+    {
+      "drug": "BNT166A",
+      "drug_type": "biological",
+      "category": "vaccines",
+      "description": "Intramuscular injection. Injections should be given in the deltoid muscle, using the same non-dominant arm for all IMP doses.",
+      "phase": 2,
+      "smiles": null,
+      "source": "clinicaltrials.gov",
+      "source_type": "clinical_trial",
+      "trial_status": "RECRUITING",
+      "references": {
+        "nct_id": "NCT07379580",
+        "clinicaltrials_url": "https://clinicaltrials.gov/study/NCT07379580",
+        "trial_title": "A Randomized Clinical Trial Investigating the Safety, Reactogenicity, and Immunogenicity After Immunization With an mRNA-based Mpox Vaccine Candidate in Africa",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=BNT166A",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=BNT166A"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    }
+  ]
+}

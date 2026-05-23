@@ -1,0 +1,27 @@
+[
+  {
+    "symbol": "ERBB2",
+    "name": "erb-b2 receptor tyrosine kinase 2",
+    "overall_score": "65.8%"
+  },
+  {
+    "symbol": "ESR1",
+    "name": "estrogen receptor 1",
+    "overall_score": "46.1%"
+  },
+  {
+    "symbol": "TOP1",
+    "name": "DNA topoisomerase I",
+    "overall_score": "44.7%"
+  },
+  {
+    "symbol": "TUBB2B",
+    "name": "tubulin beta 2B class IIb",
+    "overall_score": "40.2%"
+  },
+  {
+    "symbol": "TUBB3",
+    "name": "tubulin beta 3 class III",
+    "overall_score": "40.2%"
+  }
+]

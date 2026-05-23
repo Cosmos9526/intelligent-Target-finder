@@ -1,0 +1,22 @@
+[
+  {
+    "disease": "non-small cell lung carcinoma",
+    "score": "85.2%"
+  },
+  {
+    "disease": "lung cancer",
+    "score": "76.6%"
+  },
+  {
+    "disease": "lung adenocarcinoma",
+    "score": "76.4%"
+  },
+  {
+    "disease": "cancer",
+    "score": "74.6%"
+  },
+  {
+    "disease": "breast cancer",
+    "score": "67.8%"
+  }
+]

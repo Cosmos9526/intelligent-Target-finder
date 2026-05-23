@@ -1,0 +1,22 @@
+[
+  {
+    "disease": "Alzheimer disease",
+    "score": "62.8%"
+  },
+  {
+    "disease": "Dementia",
+    "score": "60.6%"
+  },
+  {
+    "disease": "Parkinson disease",
+    "score": "60.0%"
+  },
+  {
+    "disease": "Myasthenia gravis",
+    "score": "58.3%"
+  },
+  {
+    "disease": "glaucoma",
+    "score": "54.4%"
+  }
+]

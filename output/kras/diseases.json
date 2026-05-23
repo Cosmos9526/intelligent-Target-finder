@@ -1,0 +1,22 @@
+[
+  {
+    "disease": "Noonan syndrome 3",
+    "score": "82.6%"
+  },
+  {
+    "disease": "cardiofaciocutaneous syndrome 2",
+    "score": "81.4%"
+  },
+  {
+    "disease": "Noonan syndrome",
+    "score": "81.3%"
+  },
+  {
+    "disease": "non-small cell lung carcinoma",
+    "score": "80.9%"
+  },
+  {
+    "disease": "cardiofaciocutaneous syndrome",
+    "score": "79.4%"
+  }
+]

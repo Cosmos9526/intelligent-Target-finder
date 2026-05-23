@@ -1,0 +1,12 @@
+[
+  {
+    "symbol": "APP",
+    "name": "amyloid beta precursor protein",
+    "overall_score": "87.0%"
+  },
+  {
+    "symbol": "PSEN1",
+    "name": "presenilin 1",
+    "overall_score": "86.6%"
+  }
+]

@@ -1,0 +1,201 @@
+{
+  "small_molecules": [
+    {
+      "drug": "SALIRASIB",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CC(C)=CCC/C(C)=C/CC/C(C)=C/CSc1ccccc1C(=O)O",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 4 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 358.55,
+        "logp": 6.9,
+        "hbd": 1,
+        "hba": 2,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 37.3,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 10,
+        "fraction_csp3": 0.409,
+        "num_aromatic_rings": 1,
+        "heavy_atom_count": 25,
+        "molar_refractivity": 109.54,
+        "veber_compliant": true,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "2/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "isolated_alkene",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=6.9 > 3.7, MW=359 > 350)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=SALIRASIB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=SALIRASIB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=SALIRASIB"
+      }
+    },
+    {
+      "drug": "ADAGRASIB",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "C=C(F)C(=O)N1CCN(c2nc(OC[C@@H]3CCCN3C)nc3c2CCN(c2cccc4cccc(Cl)c24)C3)C[C@@H]1CC#N",
+      "phase": "APPROVAL",
+      "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 4 approved and 1 investigational indication.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 604.13,
+        "logp": 4.73,
+        "hbd": 0,
+        "hba": 8,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 88.83,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 7,
+        "fraction_csp3": 0.438,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 43,
+        "molar_refractivity": 165.08,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "3/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "Michael_acceptor_1",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=4.7 > 3.7, MW=604 > 350)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=ADAGRASIB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=ADAGRASIB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=ADAGRASIB"
+      }
+    },
+    {
+      "drug": "SOTORASIB",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "C=CC(=O)N1CCN(c2nc(=O)n(-c3c(C)ccnc3C(C)C)c3cc(-c4c(O)cccc4F)c(F)cc23)[C@@H](C)C1",
+      "phase": "APPROVAL",
+      "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for neoplasm and non-small cell lung carcinoma and 4 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 559.62,
+        "logp": 5.09,
+        "hbd": 1,
+        "hba": 6,
+        "lipinski_violations": 2,
+        "pass_lipinski": false
+      },
+      "admet": {
+        "tpsa": 91.56,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 5,
+        "fraction_csp3": 0.29,
+        "num_aromatic_rings": 4,
+        "heavy_atom_count": 41,
+        "molar_refractivity": 154.56,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "2/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "Michael_acceptor_1",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=5.1 > 3.7, MW=560 > 350)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=SOTORASIB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=SOTORASIB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=SOTORASIB"
+      }
+    }
+  ],
+  "peptides": [
+    {
+      "drug": "RE002 T CELL",
+      "drug_type": "biological",
+      "category": "peptides",
+      "description": "All subjects who met the entry and exit criteria and signed the informed consent form were observed in hospital at the beginning of lymphocyte clearance chemotherapy, with the dosage of cyclophosphami",
+      "phase": 1,
+      "smiles": null,
+      "source": "clinicaltrials.gov",
+      "source_type": "clinical_trial",
+      "trial_status": "RECRUITING",
+      "references": {
+        "nct_id": "NCT06546150",
+        "clinicaltrials_url": "https://clinicaltrials.gov/study/NCT06546150",
+        "trial_title": "RE002 T Cell Injection for the Treatment of KRAS G12D Mutated Solid Tumors",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=RE002+T+CELL",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=RE002+T+CELL"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    }
+  ]
+}

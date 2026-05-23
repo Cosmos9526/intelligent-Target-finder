@@ -1,0 +1,11 @@
+{
+  "engine_version": "3.4.0",
+  "query": "Acetylcholinesterase",
+  "mode": "Disease Search",
+  "files": [
+    "info.json",
+    "targets_summary.json",
+    "proteins.json"
+  ],
+  "total_files": 3
+}

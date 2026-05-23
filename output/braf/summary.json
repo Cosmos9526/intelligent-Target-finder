@@ -1,0 +1,12 @@
+{
+  "engine_version": "3.4.0",
+  "query": "BRAF",
+  "mode": "Target Search",
+  "files": [
+    "info.json",
+    "diseases.json",
+    "proteins.json",
+    "drugs.json"
+  ],
+  "total_files": 4
+}

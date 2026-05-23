@@ -1,0 +1,22 @@
+[
+  {
+    "disease": "Lessel-Kubisch syndrome",
+    "score": "44.6%"
+  },
+  {
+    "disease": "cancer",
+    "score": "39.9%"
+  },
+  {
+    "disease": "Li-Fraumeni syndrome",
+    "score": "38.9%"
+  },
+  {
+    "disease": "skin basal cell carcinoma",
+    "score": "37.4%"
+  },
+  {
+    "disease": "prostate carcinoma",
+    "score": "37.2%"
+  }
+]

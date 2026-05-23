@@ -1,0 +1,1050 @@
+{
+  "small_molecules": [
+    {
+      "drug": "PLIXORAFENIB",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "O=C(c1c(F)ccc(NS(=O)(=O)N2CC[C@@H](F)C2)c1F)c1c[nH]c2ncc(-c3cnc(C4CC4)nc3)cc12",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 9 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 542.54,
+        "logp": 4.11,
+        "hbd": 2,
+        "hba": 6,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 120.94,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 7,
+        "fraction_csp3": 0.28,
+        "num_aromatic_rings": 4,
+        "heavy_atom_count": 38,
+        "molar_refractivity": 132.51,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": true,
+        "drug_score": "4/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": true,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=4.1 > 3.7, MW=543 > 350)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aromatic_secondary_amine",
+            "description": "Potential AMES mutagenicity: Aromatic secondary amine detected"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "BRAF",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=PLIXORAFENIB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=PLIXORAFENIB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=PLIXORAFENIB"
+      }
+    },
+    {
+      "drug": "TOVORAFENIB",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "C[C@@H](NC(=O)c1ncnc(N)c1Cl)c1ncc(C(=O)Nc2cc(C(F)(F)F)c(Cl)cn2)s1",
+      "phase": "APPROVAL",
+      "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for low grade glioma and 5 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 506.3,
+        "logp": 3.98,
+        "hbd": 3,
+        "hba": 8,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 135.78,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 5,
+        "fraction_csp3": 0.176,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 32,
+        "molar_refractivity": 111.65,
+        "veber_compliant": true,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": true,
+        "drug_score": "3/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=4.0 > 3.7, MW=506 > 350)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "BRAF",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=TOVORAFENIB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=TOVORAFENIB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=TOVORAFENIB"
+      }
+    },
+    {
+      "drug": "REGORAFENIB",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CNC(=O)c1cc(Oc2ccc(NC(=O)Nc3ccc(Cl)c(C(F)(F)F)c3)c(F)c2)ccn1",
+      "phase": "APPROVAL",
+      "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 4 approved and 30 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 482.82,
+        "logp": 5.69,
+        "hbd": 3,
+        "hba": 4,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 92.35,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 5,
+        "fraction_csp3": 0.095,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 33,
+        "molar_refractivity": 113.2,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "3/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": true,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=5.7 > 3.7, MW=483 > 350)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aromatic_secondary_amine",
+            "description": "Potential AMES mutagenicity: Aromatic secondary amine detected"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "BRAF",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=REGORAFENIB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=REGORAFENIB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=REGORAFENIB"
+      }
+    },
+    {
+      "drug": "BELVARAFENIB",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "Cc1ccc2c(Nc3cccc(Cl)c3F)nccc2c1NC(=O)c1csc2c(N)ncnc12",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2, with 1 investigational indication.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 478.94,
+        "logp": 5.92,
+        "hbd": 3,
+        "hba": 7,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 105.82,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 4,
+        "fraction_csp3": 0.043,
+        "num_aromatic_rings": 5,
+        "heavy_atom_count": 33,
+        "molar_refractivity": 130.95,
+        "veber_compliant": true,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "2/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": true,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=5.9 > 3.7, MW=479 > 350)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aromatic_secondary_amine",
+            "description": "Potential AMES mutagenicity: Aromatic secondary amine detected"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "BRAF",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=BELVARAFENIB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=BELVARAFENIB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=BELVARAFENIB"
+      }
+    },
+    {
+      "drug": "SORAFENIB",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CNC(=O)c1cc(Oc2ccc(NC(=O)Nc3ccc(Cl)c(C(F)(F)F)c3)cc2)ccn1.Cc1ccc(S(=O)(=O)O)cc1",
+      "phase": "APPROVAL",
+      "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 3 approved and 54 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 637.04,
+        "logp": 6.79,
+        "hbd": 4,
+        "hba": 6,
+        "lipinski_violations": 2,
+        "pass_lipinski": false
+      },
+      "admet": {
+        "tpsa": 146.72,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 6,
+        "fraction_csp3": 0.107,
+        "num_aromatic_rings": 4,
+        "heavy_atom_count": 43,
+        "molar_refractivity": 154.23,
+        "veber_compliant": false,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "0/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": true,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "Sulfonic_acid_2",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=6.8 > 3.7, MW=637 > 350)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aromatic_secondary_amine",
+            "description": "Potential AMES mutagenicity: Aromatic secondary amine detected"
+          }
+        ],
+        "risk_level": "High",
+        "is_clean": false
+      },
+      "target": "BRAF",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=SORAFENIB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=SORAFENIB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=SORAFENIB"
+      }
+    },
+    {
+      "drug": "PIMASERTIB",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "O=C(NC[C@H](O)CO)c1ccncc1Nc1ccc(I)cc1F",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 5 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 431.21,
+        "logp": 1.65,
+        "hbd": 4,
+        "hba": 5,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 94.48,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 6,
+        "fraction_csp3": 0.2,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 23,
+        "molar_refractivity": 92.06,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": false,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "iodine",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aromatic_secondary_amine",
+            "description": "Potential AMES mutagenicity: Aromatic secondary amine detected"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "MAP2K1",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=PIMASERTIB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=PIMASERTIB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=PIMASERTIB"
+      }
+    },
+    {
+      "drug": "MIRDAMETINIB",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "O=C(NOC[C@H](O)CO)c1ccc(F)c(F)c1Nc1ccc(I)cc1F",
+      "phase": "APPROVAL",
+      "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with 3 approved and 3 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 482.2,
+        "logp": 2.47,
+        "hbd": 4,
+        "hba": 5,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 90.82,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 7,
+        "fraction_csp3": 0.188,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 26,
+        "molar_refractivity": 95.27,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": true,
+        "drug_score": "4/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 2,
+        "herg_risk": false,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "iodine",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "Oxygen-nitrogen_single_bond",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aromatic_secondary_amine",
+            "description": "Potential AMES mutagenicity: Aromatic secondary amine detected"
+          }
+        ],
+        "risk_level": "High",
+        "is_clean": false
+      },
+      "target": "MAP2K1",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=MIRDAMETINIB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=MIRDAMETINIB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=MIRDAMETINIB"
+      }
+    },
+    {
+      "drug": "REFAMETINIB",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "COc1cc(F)c(F)c(Nc2ccc(I)cc2F)c1NS(=O)(=O)C1(C[C@H](O)CO)CC1",
+      "phase": "PHASE_3",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 3 (across all indications), with 4 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 572.34,
+        "logp": 3.48,
+        "hbd": 4,
+        "hba": 6,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 107.89,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 9,
+        "fraction_csp3": 0.368,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 31,
+        "molar_refractivity": 117.53,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": true,
+        "drug_score": "4/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": false,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "iodine",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aromatic_secondary_amine",
+            "description": "Potential AMES mutagenicity: Aromatic secondary amine detected"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "MAP2K1",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=REFAMETINIB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=REFAMETINIB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=REFAMETINIB"
+      }
+    },
+    {
+      "drug": "TAK-733",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "Cn1c(=O)c(F)c(Nc2ccc(I)cc2F)c2c(=O)n(C[C@@H](O)CO)cnc21",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2, with 1 investigational indication.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 504.23,
+        "logp": 1.07,
+        "hbd": 3,
+        "hba": 6,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 109.38,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 5,
+        "fraction_csp3": 0.235,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 28,
+        "molar_refractivity": 106.69,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": true,
+        "drug_score": "4/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": false,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "iodine",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aromatic_secondary_amine",
+            "description": "Potential AMES mutagenicity: Aromatic secondary amine detected"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "MAP2K1",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=TAK-733",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=TAK-733",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=TAK-733"
+      }
+    },
+    {
+      "drug": "CI-1040",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "O=C(NOCC1CC1)c1ccc(F)c(F)c1Nc1ccc(I)cc1Cl",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 8 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 478.66,
+        "logp": 5.04,
+        "hbd": 2,
+        "hba": 3,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 50.36,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 6,
+        "fraction_csp3": 0.235,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 25,
+        "molar_refractivity": 99.95,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": false,
+        "drug_score": "4/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 2,
+        "herg_risk": true,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "iodine",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "Oxygen-nitrogen_single_bond",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=5.0 > 3.7, MW=479 > 350)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aromatic_secondary_amine",
+            "description": "Potential AMES mutagenicity: Aromatic secondary amine detected"
+          }
+        ],
+        "risk_level": "High",
+        "is_clean": false
+      },
+      "target": "MAP2K1",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CI-1040",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CI-1040",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CI-1040"
+      }
+    }
+  ],
+  "peptides": [
+    {
+      "drug": "GP100 ANTIGEN",
+      "drug_type": "biological",
+      "category": "peptides",
+      "description": "Biological intervention in clinical trial",
+      "phase": 2,
+      "smiles": null,
+      "source": "clinicaltrials.gov",
+      "source_type": "clinical_trial",
+      "trial_status": "COMPLETED",
+      "references": {
+        "nct_id": "NCT00032045",
+        "clinicaltrials_url": "https://clinicaltrials.gov/study/NCT00032045",
+        "trial_title": "Vaccine Therapy and Monoclonal Antibody Therapy in Treating Patients With Stage IV Melanoma",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=GP100+ANTIGEN",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=GP100+ANTIGEN"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    },
+    {
+      "drug": "LIFILEUCEL (LN-144/LN-145)",
+      "drug_type": "biological",
+      "category": "peptides",
+      "description": "Lifileucel (LN-144/LN-145) is an autologous Tumor Infiltrating Lymphocytes (TIL) cell therapy that utilizes a 22-day centralized GMP process. Lifileucel is infused as part of a treatment regimen that ",
+      "phase": 1,
+      "smiles": null,
+      "source": "clinicaltrials.gov",
+      "source_type": "clinical_trial",
+      "trial_status": "RECRUITING",
+      "references": {
+        "nct_id": "NCT05607095",
+        "clinicaltrials_url": "https://clinicaltrials.gov/study/NCT05607095",
+        "trial_title": "A Study of LN-144 or LN-145 in People With Advanced Uveal Melanoma, Undifferentiated Pleomorphic Sarcoma, or Dedifferentiated Liposarcoma",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=LIFILEUCEL+(LN-144/LN-145)",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=LIFILEUCEL+(LN-144/LN-145)"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    }
+  ],
+  "supplements": [
+    {
+      "drug": "VITAMIN D",
+      "description": "Clinical studies have linked higher serum 25(OH)D levels with improved survival outcomes and reduced recurrence risk in melanoma patients.",
+      "phase": null,
+      "category": "supplements",
+      "drug_type": "supplement",
+      "source": "gemini",
+      "source_type": "ai_discovered",
+      "smiles": "C=C1CC[C@H](O)C/C1=C/C=C1\\CCC[C@]2(C)[C@@H]([C@H](C)/C=C/[C@H](C)C(C)C)CC[C@@H]12",
+      "references": {
+        "pubmed_search": "https://pubmed.ncbi.nlm.nih.gov/?term=VITAMIN+D+melanoma",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=VITAMIN+D",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=VITAMIN+D",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=VITAMIN+D"
+      },
+      "lipinski": {
+        "mw": 396.66,
+        "logp": 7.64,
+        "hbd": 1,
+        "hba": 1,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 20.23,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 5,
+        "fraction_csp3": 0.714,
+        "num_aromatic_rings": 0,
+        "heavy_atom_count": 29,
+        "molar_refractivity": 125.64,
+        "veber_compliant": true,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "2/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "isolated_alkene",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=7.6 > 3.7, MW=397 > 350)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      }
+    },
+    {
+      "drug": "MELATONIN",
+      "description": "Clinical trials have investigated melatonin as an adjuvant therapy in melanoma, showing potential to enhance the efficacy of conventional treatments and improve patient outcomes.",
+      "phase": null,
+      "category": "supplements",
+      "drug_type": "supplement",
+      "source": "gemini",
+      "source_type": "ai_discovered",
+      "smiles": "COc1ccc2[nH]cc(CCNC(C)=O)c2c1",
+      "references": {
+        "pubmed_search": "https://pubmed.ncbi.nlm.nih.gov/?term=MELATONIN+melanoma",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=MELATONIN",
+        "pubchem_cid": 896,
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/896",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=MELATONIN",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=MELATONIN"
+      },
+      "lipinski": {
+        "mw": 232.28,
+        "logp": 1.86,
+        "hbd": 2,
+        "hba": 2,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 54.12,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 4,
+        "fraction_csp3": 0.308,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 17,
+        "molar_refractivity": 67.24,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": true,
+        "drug_score": "4/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      }
+    },
+    {
+      "drug": "CURCUMIN",
+      "description": "Early-phase clinical trials have explored curcumin's potential as an adjuvant in melanoma treatment, demonstrating its safety and preliminary anti-cancer activity, often in combination with standard therapies.",
+      "phase": null,
+      "category": "supplements",
+      "drug_type": "supplement",
+      "source": "gemini",
+      "source_type": "ai_discovered",
+      "smiles": "COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O",
+      "references": {
+        "pubmed_search": "https://pubmed.ncbi.nlm.nih.gov/?term=CURCUMIN+melanoma",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CURCUMIN",
+        "pubchem_cid": 969516,
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/969516",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CURCUMIN",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CURCUMIN"
+      },
+      "lipinski": {
+        "mw": 368.39,
+        "logp": 3.37,
+        "hbd": 2,
+        "hba": 6,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 93.06,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 8,
+        "fraction_csp3": 0.143,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 27,
+        "molar_refractivity": 102.02,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 2,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "beta-keto/anhydride",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "Michael_acceptor_1",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      }
+    },
+    {
+      "drug": "GREEN TEA EXTRACT (EGCG)",
+      "description": "Clinical studies have investigated the chemopreventive potential of green tea catechins, including EGCG, in skin cancers and explored its role as an adjuvant in melanoma treatment.",
+      "phase": null,
+      "category": "supplements",
+      "drug_type": "supplement",
+      "source": "gemini",
+      "source_type": "ai_discovered",
+      "smiles": "CC1(C)C(/C=C/C=C/C=C/C=C2\\N(CCCCS(=O)(=O)[O-])c3ccc4ccccc4c3C2(C)C)=[N+](CCCCS(=O)(=O)[O-])c2ccc3ccccc3c21.[Na+]",
+      "references": {
+        "pubmed_search": "https://pubmed.ncbi.nlm.nih.gov/?term=GREEN+TEA+EXTRACT+(EGCG)+melanoma",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=GREEN+TEA+EXTRACT+(EGCG)",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=GREEN+TEA+EXTRACT+(EGCG)",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=GREEN+TEA+EXTRACT+(EGCG)"
+      },
+      "lipinski": {
+        "mw": 774.98,
+        "logp": 5.37,
+        "hbd": 0,
+        "hba": 7,
+        "lipinski_violations": 2,
+        "pass_lipinski": false
+      },
+      "admet": {
+        "tpsa": 120.65,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 14,
+        "fraction_csp3": 0.326,
+        "num_aromatic_rings": 4,
+        "heavy_atom_count": 54,
+        "molar_refractivity": 214.19,
+        "veber_compliant": false,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "1/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 4,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "Aliphatic_long_chain",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "polyene",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "quaternary_nitrogen_1",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "Sulfonic_acid_2",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=5.4 > 3.7, MW=775 > 350)"
+          }
+        ],
+        "risk_level": "High",
+        "is_clean": false
+      }
+    }
+  ],
+  "antibodies_nanobodies": [
+    {
+      "drug": "IPILIMUMAB",
+      "drug_type": "biological",
+      "category": "antibodies_nanobodies",
+      "description": "Ipilimumab was administered IV over 90 minutes at a dose of 3 mg/kg directly preceding the NY-ESO-1 injection every 3 weeks for 4 doses.",
+      "phase": 1,
+      "smiles": null,
+      "source": "clinicaltrials.gov",
+      "source_type": "clinical_trial",
+      "trial_status": "TERMINATED",
+      "references": {
+        "nct_id": "NCT01810016",
+        "clinicaltrials_url": "https://clinicaltrials.gov/study/NCT01810016",
+        "trial_title": "NY-ESO-1 Vaccine in Combination With Ipilimumab in Patients With Unresectable or Metastatic Melanoma",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=IPILIMUMAB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=IPILIMUMAB"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    },
+    {
+      "drug": "NIVOLUMAB",
+      "drug_type": "biological",
+      "category": "antibodies_nanobodies",
+      "description": "Given IV",
+      "phase": 3,
+      "smiles": null,
+      "source": "clinicaltrials.gov",
+      "source_type": "clinical_trial",
+      "trial_status": "ACTIVE_NOT_RECRUITING",
+      "references": {
+        "nct_id": "NCT02224781",
+        "clinicaltrials_url": "https://clinicaltrials.gov/study/NCT02224781",
+        "trial_title": "Dabrafenib and Trametinib Followed by Ipilimumab and Nivolumab or Ipilimumab and Nivolumab Followed by Dabrafenib and Trametinib in Treating Patients With Stage III-IV BRAFV600 Melanoma",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=NIVOLUMAB",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=NIVOLUMAB"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    }
+  ],
+  "vaccines": [
+    {
+      "drug": "NY-ESO-1 PROTEIN VACCINE",
+      "drug_type": "biological",
+      "category": "vaccines",
+      "description": "NY-ESO-1 recombinant protein (250 µg) was mixed with Poly-ICLC (1 mg) and Montanide ISA-51 VG (1 mL) and administered SC directly following the ipilimumab infusion every 3 weeks for 4 doses.",
+      "phase": 1,
+      "smiles": null,
+      "source": "clinicaltrials.gov",
+      "source_type": "clinical_trial",
+      "trial_status": "TERMINATED",
+      "references": {
+        "nct_id": "NCT01810016",
+        "clinicaltrials_url": "https://clinicaltrials.gov/study/NCT01810016",
+        "trial_title": "NY-ESO-1 Vaccine in Combination With Ipilimumab in Patients With Unresectable or Metastatic Melanoma",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=NY-ESO-1+PROTEIN+VACCINE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=NY-ESO-1+PROTEIN+VACCINE"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    },
+    {
+      "drug": "NY-ESO-1 OLP4 VACCINE WITH POLY-ICLC AND MONTANIDE",
+      "drug_type": "biological",
+      "category": "vaccines",
+      "description": "NY-ESO-1 OLP4 (1 mg) was mixed in 5% dextrose solution in water with Poly-ICLC (1 mg) and Montanide ISA-51 VG (1 mL) and administered SC directly following the ipilimumab infusion every 3 weeks for 4 ",
+      "phase": 1,
+      "smiles": null,
+      "source": "clinicaltrials.gov",
+      "source_type": "clinical_trial",
+      "trial_status": "TERMINATED",
+      "references": {
+        "nct_id": "NCT01810016",
+        "clinicaltrials_url": "https://clinicaltrials.gov/study/NCT01810016",
+        "trial_title": "NY-ESO-1 Vaccine in Combination With Ipilimumab in Patients With Unresectable or Metastatic Melanoma",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=NY-ESO-1+OLP4+VACCINE+WITH+POLY-ICLC+AND+MONTANIDE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=NY-ESO-1+OLP4+VACCINE+WITH+POLY-ICLC+AND+MONTANIDE"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    },
+    {
+      "drug": "NY-ESO-1 OLP4 VACCINE WITH POLY-ICLC",
+      "drug_type": "biological",
+      "category": "vaccines",
+      "description": "NY-ESO-1 OLP4 (1 mg) was mixed in 5% dextrose solution in water with Poly-ICLC (1 mg) and administered SC directly following the ipilimumab infusion every 3 weeks for 4 doses.",
+      "phase": 1,
+      "smiles": null,
+      "source": "clinicaltrials.gov",
+      "source_type": "clinical_trial",
+      "trial_status": "TERMINATED",
+      "references": {
+        "nct_id": "NCT01810016",
+        "clinicaltrials_url": "https://clinicaltrials.gov/study/NCT01810016",
+        "trial_title": "NY-ESO-1 Vaccine in Combination With Ipilimumab in Patients With Unresectable or Metastatic Melanoma",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=NY-ESO-1+OLP4+VACCINE+WITH+POLY-ICLC",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=NY-ESO-1+OLP4+VACCINE+WITH+POLY-ICLC"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    },
+    {
+      "drug": "6MHP",
+      "drug_type": "biological",
+      "category": "vaccines",
+      "description": "6 melanoma helper vaccine comprised of 6 class II MHC-restricted helper peptides",
+      "phase": 2,
+      "smiles": null,
+      "source": "clinicaltrials.gov",
+      "source_type": "clinical_trial",
+      "trial_status": "COMPLETED",
+      "references": {
+        "nct_id": "NCT03617328",
+        "clinicaltrials_url": "https://clinicaltrials.gov/study/NCT03617328",
+        "trial_title": "Vaccination With 6MHP, With or Without Systemic CDX-1127, in Patients With Stage II-IV Melanoma",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=6MHP",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=6MHP"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    },
+    {
+      "drug": "INCOMPLETE FREUND'S ADJUVANT",
+      "drug_type": "biological",
+      "category": "vaccines",
+      "description": "Biological intervention in clinical trial",
+      "phase": 2,
+      "smiles": null,
+      "source": "clinicaltrials.gov",
+      "source_type": "clinical_trial",
+      "trial_status": "COMPLETED",
+      "references": {
+        "nct_id": "NCT00032045",
+        "clinicaltrials_url": "https://clinicaltrials.gov/study/NCT00032045",
+        "trial_title": "Vaccine Therapy and Monoclonal Antibody Therapy in Treating Patients With Stage IV Melanoma",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=INCOMPLETE+FREUND'S+ADJUVANT",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=INCOMPLETE+FREUND'S+ADJUVANT"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    }
+  ]
+}

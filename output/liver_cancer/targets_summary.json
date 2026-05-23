@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "TP53",
+    "name": "tumor protein p53",
+    "overall_score": "83.1%"
+  },
+  {
+    "symbol": "CTNNB1",
+    "name": "catenin beta 1",
+    "overall_score": "81.0%"
+  },
+  {
+    "symbol": "AXIN1",
+    "name": "axin 1",
+    "overall_score": "80.5%"
+  }
+]

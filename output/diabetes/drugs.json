@@ -1,0 +1,695 @@
+{
+  "small_molecules": [
+    {
+      "drug": "GLIPIZIDE",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "Cc1cnc(C(=O)NCCc2ccc(S(=O)(=O)NC(=O)NC3CCCCC3)cc2)cn1",
+      "phase": "APPROVAL",
+      "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for diabetes mellitus and type 2 diabetes mellitus and 1 investigational indication.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 445.55,
+        "logp": 2.08,
+        "hbd": 3,
+        "hba": 6,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 130.15,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 7,
+        "fraction_csp3": 0.429,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 31,
+        "molar_refractivity": 114.97,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "target": "ABCC8",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=GLIPIZIDE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=GLIPIZIDE",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=GLIPIZIDE"
+      }
+    },
+    {
+      "drug": "GLICLAZIDE",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "Cc1ccc(S(=O)(=O)NC(=O)NN2CC3CCCC3C2)cc1",
+      "phase": "APPROVAL",
+      "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for diabetes mellitus and 3 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 323.42,
+        "logp": 1.63,
+        "hbd": 2,
+        "hba": 4,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 78.51,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 3,
+        "fraction_csp3": 0.533,
+        "num_aromatic_rings": 1,
+        "heavy_atom_count": 22,
+        "molar_refractivity": 82.44,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "target": "ABCC8",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=GLICLAZIDE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=GLICLAZIDE",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=GLICLAZIDE"
+      }
+    },
+    {
+      "drug": "TOLAZAMIDE",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "Cc1ccc(S(=O)(=O)NC(=O)NN2CCCCCC2)cc1",
+      "phase": "APPROVAL",
+      "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for diabetes mellitus and type 2 diabetes mellitus.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 311.41,
+        "logp": 1.77,
+        "hbd": 2,
+        "hba": 4,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 78.51,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 3,
+        "fraction_csp3": 0.5,
+        "num_aromatic_rings": 1,
+        "heavy_atom_count": 21,
+        "molar_refractivity": 80.07,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "target": "ABCC8",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=TOLAZAMIDE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=TOLAZAMIDE",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=TOLAZAMIDE"
+      }
+    },
+    {
+      "drug": "GLIMEPIRIDE",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CCC1=C(C)CN(C(=O)NCCc2ccc(S(=O)(=O)NC(=O)N[C@H]3CC[C@H](C)CC3)cc2)C1=O",
+      "phase": "APPROVAL",
+      "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for diabetes mellitus and type 2 diabetes mellitus and 1 investigational indication.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 490.63,
+        "logp": 3.07,
+        "hbd": 3,
+        "hba": 5,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 124.68,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 7,
+        "fraction_csp3": 0.542,
+        "num_aromatic_rings": 1,
+        "heavy_atom_count": 34,
+        "molar_refractivity": 128.52,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": true,
+        "drug_score": "4/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "target": "ABCC8",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=GLIMEPIRIDE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=GLIMEPIRIDE",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=GLIMEPIRIDE"
+      }
+    },
+    {
+      "drug": "ACETOHEXAMIDE",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CC(=O)c1ccc(S(=O)(=O)NC(=O)NC2CCCCC2)cc1",
+      "phase": "APPROVAL",
+      "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for diabetes mellitus and 1 investigational indication.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 324.4,
+        "logp": 2.21,
+        "hbd": 2,
+        "hba": 4,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 92.34,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 4,
+        "fraction_csp3": 0.467,
+        "num_aromatic_rings": 1,
+        "heavy_atom_count": 22,
+        "molar_refractivity": 82.17,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "target": "ABCC8",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=ACETOHEXAMIDE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=ACETOHEXAMIDE",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=ACETOHEXAMIDE"
+      }
+    },
+    {
+      "drug": "DORZAGLIATIN",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CC(C)C[C@@H](C(=O)Nc1ccn(C[C@@H](O)CO)n1)N1CC(Oc2ccccc2Cl)=CC1=O",
+      "phase": "APPROVAL",
+      "description": "Small molecule drug with a maximum clinical stage of Approval (across all indications), with an approval for diabetes mellitus and 3 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 462.93,
+        "logp": 2.05,
+        "hbd": 3,
+        "hba": 6,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 116.92,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 10,
+        "fraction_csp3": 0.409,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 32,
+        "molar_refractivity": 119.07,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "target": "GCK",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=DORZAGLIATIN",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=DORZAGLIATIN",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=DORZAGLIATIN"
+      }
+    },
+    {
+      "drug": "PF-04991532",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "O=C(O)c1ccc(NC(=O)[C@H](CC2CCCC2)n2cnc(C(F)(F)F)c2)nc1",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2, with 1 investigational indication.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 396.37,
+        "logp": 3.76,
+        "hbd": 2,
+        "hba": 4,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 97.11,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 6,
+        "fraction_csp3": 0.444,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 28,
+        "molar_refractivity": 92.67,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=3.8 > 3.7, MW=396 > 350)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "GCK",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=PF-04991532",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=PF-04991532",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=PF-04991532"
+      }
+    },
+    {
+      "drug": "NERIGLIATIN",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "Cc1cnc(NC(=O)c2cc(Oc3cnc(C(=O)N(C)C)nc3)c3cc(C)oc3c2)cn1",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2, with 1 investigational indication.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 432.44,
+        "logp": 3.38,
+        "hbd": 1,
+        "hba": 8,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 123.34,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 5,
+        "fraction_csp3": 0.182,
+        "num_aromatic_rings": 4,
+        "heavy_atom_count": 32,
+        "molar_refractivity": 115.8,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "target": "GCK",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=NERIGLIATIN",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=NERIGLIATIN",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=NERIGLIATIN"
+      }
+    },
+    {
+      "drug": "AZD-1656",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "COc1ccc(NC(=O)Cn2c(-c3ccc(OC)cc3)cn(-c3ccc(C)cc3)c2=O)cc1",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2 (across all indications), with 3 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 443.5,
+        "logp": 4.27,
+        "hbd": 1,
+        "hba": 4,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 74.49,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 7,
+        "fraction_csp3": 0.154,
+        "num_aromatic_rings": 4,
+        "heavy_atom_count": 33,
+        "molar_refractivity": 128.38,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": true,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=4.3 > 3.7, MW=444 > 350)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aromatic_secondary_amine",
+            "description": "Potential AMES mutagenicity: Aromatic secondary amine detected"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "GCK",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=AZD-1656",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=AZD-1656",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=AZD-1656"
+      }
+    },
+    {
+      "drug": "MK-0941",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CCS(=O)(=O)c1ccc(Oc2cc(O[C@@H](C)CO)cc(C(=O)Nc3ccn(C)n3)c2)cn1.CS(=O)(=O)O",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2, with 1 investigational indication.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 556.62,
+        "logp": 1.92,
+        "hbd": 3,
+        "hba": 10,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 187.01,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 9,
+        "fraction_csp3": 0.318,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 37,
+        "molar_refractivity": 134.29,
+        "veber_compliant": false,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "1/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "Sulfonic_acid_2",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "GCK",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=MK-0941",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=MK-0941",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=MK-0941"
+      }
+    }
+  ],
+  "supplements": [
+    {
+      "drug": "BERBERINE",
+      "description": "Numerous clinical studies have demonstrated berberine's efficacy in lowering blood glucose, improving insulin sensitivity, and reducing HbA1c levels in patients with type 2 diabetes.",
+      "phase": null,
+      "category": "supplements",
+      "drug_type": "supplement",
+      "source": "gemini",
+      "source_type": "ai_discovered",
+      "smiles": "COc1ccc2cc3[n+](cc2c1OC)CCc1cc2c(cc1-3)OCO2",
+      "references": {
+        "pubmed_search": "https://pubmed.ncbi.nlm.nih.gov/?term=BERBERINE+diabetes",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=BERBERINE",
+        "pubchem_cid": 2353,
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/2353",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=BERBERINE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=BERBERINE"
+      },
+      "lipinski": {
+        "mw": 336.37,
+        "logp": 3.1,
+        "hbd": 0,
+        "hba": 4,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 40.8,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 2,
+        "fraction_csp3": 0.25,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 25,
+        "molar_refractivity": 92.51,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "quaternary_nitrogen_1",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      }
+    },
+    {
+      "drug": "ALPHA-LIPOIC ACID",
+      "description": "Clinical trials have shown alpha-lipoic acid can improve insulin sensitivity and reduce symptoms of diabetic peripheral neuropathy.",
+      "phase": null,
+      "category": "supplements",
+      "drug_type": "supplement",
+      "source": "gemini",
+      "source_type": "ai_discovered",
+      "smiles": "O=C(O)CCCC[C@@H]1CCSS1",
+      "references": {
+        "pubmed_search": "https://pubmed.ncbi.nlm.nih.gov/?term=ALPHA-LIPOIC+ACID+diabetes",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=ALPHA-LIPOIC+ACID",
+        "pubchem_cid": 864,
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/864",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=ALPHA-LIPOIC+ACID",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=ALPHA-LIPOIC+ACID"
+      },
+      "lipinski": {
+        "mw": 206.33,
+        "logp": 2.79,
+        "hbd": 1,
+        "hba": 3,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 37.3,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 5,
+        "fraction_csp3": 0.875,
+        "num_aromatic_rings": 0,
+        "heavy_atom_count": 12,
+        "molar_refractivity": 54.56,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": true,
+        "drug_score": "4/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 2,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "Aliphatic_long_chain",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "disulphide",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      }
+    },
+    {
+      "drug": "CHROMIUM",
+      "description": "Some studies suggest chromium supplementation may improve glycemic control and insulin sensitivity in people with type 2 diabetes, though results can be mixed.",
+      "phase": null,
+      "category": "supplements",
+      "drug_type": "supplement",
+      "source": "gemini",
+      "source_type": "ai_discovered",
+      "smiles": "[Cr]",
+      "references": {
+        "pubmed_search": "https://pubmed.ncbi.nlm.nih.gov/?term=CHROMIUM+diabetes",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CHROMIUM",
+        "pubchem_cid": 23976,
+        "pubchem_url": "https://pubchem.ncbi.nlm.nih.gov/compound/23976",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CHROMIUM",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CHROMIUM"
+      },
+      "lipinski": {
+        "mw": 52.0,
+        "logp": -0.0,
+        "hbd": 0,
+        "hba": 0,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 0.0,
+        "gi_absorption": "High",
+        "bbb_permeant": true,
+        "num_rotatable_bonds": 0,
+        "fraction_csp3": 0.0,
+        "num_aromatic_rings": 0,
+        "heavy_atom_count": 1,
+        "molar_refractivity": 0.0,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "3/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      }
+    },
+    {
+      "drug": "CINNAMON",
+      "description": "Some clinical studies indicate that cinnamon supplementation may help lower fasting blood glucose and improve insulin sensitivity in individuals with type 2 diabetes.",
+      "phase": null,
+      "category": "supplements",
+      "drug_type": "supplement",
+      "source": "gemini",
+      "source_type": "ai_discovered",
+      "smiles": null,
+      "references": {
+        "pubmed_search": "https://pubmed.ncbi.nlm.nih.gov/?term=CINNAMON+diabetes",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=CINNAMON",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=CINNAMON",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=CINNAMON"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    }
+  ]
+}

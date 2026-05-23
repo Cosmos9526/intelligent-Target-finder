@@ -1,0 +1,22 @@
+[
+  {
+    "disease": "cardiofaciocutaneous syndrome",
+    "score": "87.6%"
+  },
+  {
+    "disease": "melanoma",
+    "score": "81.9%"
+  },
+  {
+    "disease": "Noonan syndrome",
+    "score": "81.8%"
+  },
+  {
+    "disease": "cardiofaciocutaneous syndrome 1",
+    "score": "76.3%"
+  },
+  {
+    "disease": "Noonan syndrome 7",
+    "score": "75.9%"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "engine_version": "3.4.0",
+  "query": "mpox",
+  "mode": "Pathogen Search",
+  "files": [
+    "info.json",
+    "pathogen_info.json",
+    "proteins.json",
+    "drugs.json"
+  ],
+  "total_files": 4
+}

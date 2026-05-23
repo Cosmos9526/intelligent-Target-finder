@@ -1,0 +1,12 @@
+17:38:45  INFO      Searching OpenTargets for 'covid19' …
+17:38:45  INFO      Resolving gene 'TLR7' → UniProt …
+🧬 Enriching targets:   0%|          | 0/1 [00:00<?, ?it/s]17:38:46  INFO      UniProt Q9NYK1 — searching RCSB PDB …
+17:38:46  INFO      Fetched 1 candidates (pool 3). Ranking …
+17:38:46  INFO      Selected top 1 from 1 candidates.
+🧬 Enriching targets: 100%|██████████| 1/1 [00:01<00:00,  1.82s/it]                                                                   Traceback (most recent call last):
+  File "<string>", line 6, in <module>
+    r = e.query('covid19', max_targets=1, max_drugs=3, max_pdb=1)
+  File "/app/biopharma_intelligence.py", line 3277, in query
+    if keyword in desc_text.lower():
+                  ^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'lower'

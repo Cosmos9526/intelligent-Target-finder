@@ -1,0 +1,13 @@
+{
+  "engine_version": "3.4.0",
+  "query": "covid19",
+  "mode": "Disease Search",
+  "files": [
+    "info.json",
+    "targets_summary.json",
+    "pathogen_info.json",
+    "proteins.json",
+    "drugs.json"
+  ],
+  "total_files": 5
+}

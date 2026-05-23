@@ -1,0 +1,456 @@
+{
+  "small_molecules": [
+    {
+      "drug": "TRAMIPROSATE",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "NCCCS(=O)(=O)O",
+      "phase": "PHASE_3",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 3, with 1 investigational indication.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 139.18,
+        "logp": -0.78,
+        "hbd": 2,
+        "hba": 3,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 80.39,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 3,
+        "fraction_csp3": 1.0,
+        "num_aromatic_rings": 0,
+        "heavy_atom_count": 8,
+        "molar_refractivity": 30.09,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "3/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 1,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": "Sulfonic_acid_2",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "APP",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=TRAMIPROSATE",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=TRAMIPROSATE",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=TRAMIPROSATE"
+      }
+    },
+    {
+      "drug": "SEMAGACESTAT",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "CC(C)[C@H](O)C(=O)N[C@@H](C)C(=O)N[C@H]1C(=O)N(C)CCc2ccccc21",
+      "phase": "PHASE_3",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 3 (across all indications), with 2 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 361.44,
+        "logp": 0.38,
+        "hbd": 3,
+        "hba": 4,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 98.74,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 5,
+        "fraction_csp3": 0.526,
+        "num_aromatic_rings": 1,
+        "heavy_atom_count": 26,
+        "molar_refractivity": 97.12,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": true,
+        "muegge_compliant": true,
+        "drug_score": "5/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "target": "PSEN1",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=SEMAGACESTAT",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=SEMAGACESTAT",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=SEMAGACESTAT"
+      }
+    },
+    {
+      "drug": "TARENFLURBIL",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "C[C@@H](C(=O)O)c1ccc(-c2ccccc2)c(F)c1",
+      "phase": "PHASE_3",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 3 (across all indications), with 2 investigational indications.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 244.26,
+        "logp": 3.68,
+        "hbd": 1,
+        "hba": 1,
+        "lipinski_violations": 0,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 37.3,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 3,
+        "fraction_csp3": 0.133,
+        "num_aromatic_rings": 2,
+        "heavy_atom_count": 18,
+        "molar_refractivity": 67.89,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": true,
+        "drug_score": "4/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": false,
+        "ames_risk": false,
+        "alerts": [],
+        "risk_level": "Low",
+        "is_clean": true
+      },
+      "target": "PSEN1",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=TARENFLURBIL",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=TARENFLURBIL",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=TARENFLURBIL"
+      }
+    },
+    {
+      "drug": "AVAGACESTAT",
+      "drug_type": "small molecule",
+      "category": "small_molecules",
+      "smiles": "NC(=O)[C@@H](CCC(F)(F)F)N(Cc1ccc(-c2ncon2)cc1F)S(=O)(=O)c1ccc(Cl)cc1",
+      "phase": "PHASE_2",
+      "description": "Small molecule drug with a maximum clinical stage of Phase 2, with 1 investigational indication.",
+      "source": "chembl",
+      "lipinski": {
+        "mw": 520.89,
+        "logp": 3.92,
+        "hbd": 1,
+        "hba": 6,
+        "lipinski_violations": 1,
+        "pass_lipinski": true
+      },
+      "admet": {
+        "tpsa": 119.39,
+        "gi_absorption": "High",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 9,
+        "fraction_csp3": 0.25,
+        "num_aromatic_rings": 3,
+        "heavy_atom_count": 34,
+        "molar_refractivity": 112.14,
+        "veber_compliant": true,
+        "egan_compliant": true,
+        "ghose_compliant": false,
+        "muegge_compliant": true,
+        "drug_score": "4/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 0,
+        "herg_risk": true,
+        "ames_risk": false,
+        "alerts": [
+          {
+            "filter_type": "Rule-based",
+            "name": "hERG_liability",
+            "description": "Potential hERG channel inhibition risk (LogP=3.9 > 3.7, MW=521 > 350)"
+          }
+        ],
+        "risk_level": "Medium",
+        "is_clean": false
+      },
+      "target": "PSEN1",
+      "source_type": "host_drug",
+      "references": {
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=AVAGACESTAT",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=AVAGACESTAT",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=AVAGACESTAT"
+      }
+    }
+  ],
+  "supplements": [
+    {
+      "drug": "VITAMIN E (ALPHA-TOCOPHEROL)",
+      "description": "Clinical trials have shown that high-dose alpha-tocopherol may modestly slow functional decline in individuals with moderate Alzheimer's disease.",
+      "phase": null,
+      "category": "supplements",
+      "drug_type": "supplement",
+      "source": "gemini",
+      "source_type": "ai_discovered",
+      "smiles": null,
+      "references": {
+        "pubmed_search": "https://pubmed.ncbi.nlm.nih.gov/?term=VITAMIN+E+(ALPHA-TOCOPHEROL)+Alzheimer",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=VITAMIN+E+(ALPHA-TOCOPHEROL)",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=VITAMIN+E+(ALPHA-TOCOPHEROL)",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=VITAMIN+E+(ALPHA-TOCOPHEROL)"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    },
+    {
+      "drug": "GINKGO BILOBA (EGB 761)",
+      "description": "Some clinical studies suggest that standardized Ginkgo Biloba extract may offer modest benefits in cognitive function and activities of daily living for individuals with dementia.",
+      "phase": null,
+      "category": "supplements",
+      "drug_type": "supplement",
+      "source": "gemini",
+      "source_type": "ai_discovered",
+      "smiles": null,
+      "references": {
+        "pubmed_search": "https://pubmed.ncbi.nlm.nih.gov/?term=GINKGO+BILOBA+(EGB+761)+Alzheimer",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=GINKGO+BILOBA+(EGB+761)",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=GINKGO+BILOBA+(EGB+761)",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=GINKGO+BILOBA+(EGB+761)"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    },
+    {
+      "drug": "OMEGA-3 FATTY ACIDS (DHA/EPA)",
+      "description": "While large trials in established Alzheimer's disease have shown mixed results, some research indicates potential cognitive benefits in mild cognitive impairment or early stages of the disease.",
+      "phase": null,
+      "category": "supplements",
+      "drug_type": "supplement",
+      "source": "gemini",
+      "source_type": "ai_discovered",
+      "smiles": null,
+      "references": {
+        "pubmed_search": "https://pubmed.ncbi.nlm.nih.gov/?term=OMEGA-3+FATTY+ACIDS+(DHA/EPA)+Alzheimer",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=OMEGA-3+FATTY+ACIDS+(DHA/EPA)",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=OMEGA-3+FATTY+ACIDS+(DHA/EPA)",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=OMEGA-3+FATTY+ACIDS+(DHA/EPA)"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    },
+    {
+      "drug": "B VITAMINS (FOLATE, B6, B12)",
+      "description": "High-dose supplementation with B vitamins has been shown in some trials to slow brain atrophy and cognitive decline in individuals with mild cognitive impairment and elevated homocysteine levels.",
+      "phase": null,
+      "category": "supplements",
+      "drug_type": "supplement",
+      "source": "gemini",
+      "source_type": "ai_discovered",
+      "smiles": "CC[C@H](C)[C@H]1NC(=O)[C@@H](NC(=O)[C@@H](CC(C)C)N(C)C(=O)[C@H]2CCCN2C(=O)C(C)OC(=O)OCCSSC[C@H](NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CC(=O)O)NC(=O)[C@H](CCCNC(=N)N)NC(=O)[C@H](CC(=O)O)NC(=O)CC[C@H](NC(=O)c2ccc(NCc3cnc4nc(N)[nH]c(=O)c4n3)cc2)C(=O)O)C(=O)O)[C@@H](C)OC(=O)[C@H](Cc2ccc(OC)cc2)N(C)C(=O)[C@@H]2CCCN2C(=O)[C@H](CC(C)C)NC(=O)[C@@H](C)C(=O)[C@H](C(C)C)OC(=O)C[C@@H]1O",
+      "references": {
+        "pubmed_search": "https://pubmed.ncbi.nlm.nih.gov/?term=B+VITAMINS+(FOLATE,+B6,+B12)+Alzheimer",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=B+VITAMINS+(FOLATE,+B6,+B12)",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=B+VITAMINS+(FOLATE,+B6,+B12)",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=B+VITAMINS+(FOLATE,+B6,+B12)"
+      },
+      "lipinski": {
+        "mw": 2260.49,
+        "logp": -1.06,
+        "hbd": 21,
+        "hba": 37,
+        "lipinski_violations": 3,
+        "pass_lipinski": false
+      },
+      "admet": {
+        "tpsa": 835.78,
+        "gi_absorption": "Low",
+        "bbb_permeant": false,
+        "num_rotatable_bonds": 51,
+        "fraction_csp3": 0.59,
+        "num_aromatic_rings": 4,
+        "heavy_atom_count": 158,
+        "molar_refractivity": 562.78,
+        "veber_compliant": false,
+        "egan_compliant": false,
+        "ghose_compliant": false,
+        "muegge_compliant": false,
+        "drug_score": "0/5"
+      },
+      "toxicity": {
+        "pains_alerts": 0,
+        "brenk_alerts": 6,
+        "herg_risk": false,
+        "ames_risk": true,
+        "alerts": [
+          {
+            "filter_type": "Brenk",
+            "name": ">_2_ester_groups",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "Aliphatic_long_chain",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "beta-keto/anhydride",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "disulphide",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "imine_1",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Brenk",
+            "name": "imine_2",
+            "description": "Unwanted substructure for drug development (Brenk et al.)"
+          },
+          {
+            "filter_type": "Rule-based",
+            "name": "AMES_Aromatic_secondary_amine",
+            "description": "Potential AMES mutagenicity: Aromatic secondary amine detected"
+          }
+        ],
+        "risk_level": "High",
+        "is_clean": false
+      }
+    }
+  ],
+  "antibodies_nanobodies": [
+    {
+      "drug": "GANTENERUMAB",
+      "drug_type": "antibody",
+      "category": "antibodies_nanobodies",
+      "smiles": null,
+      "phase": "PHASE_3",
+      "description": "Antibody drug with a maximum clinical stage of Phase 3, with 1 investigational indication.",
+      "source": "opentargets",
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null,
+      "target": "APP",
+      "source_type": "host_drug",
+      "references": {
+        "opentargets_search": "https://platform.opentargets.org/search?q=GANTENERUMAB&page=1&entities=drug",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=GANTENERUMAB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=GANTENERUMAB"
+      }
+    },
+    {
+      "drug": "LECANEMAB",
+      "drug_type": "antibody",
+      "category": "antibodies_nanobodies",
+      "smiles": null,
+      "phase": "APPROVAL",
+      "description": "Antibody drug with a maximum clinical stage of Approval (across all indications), with an approval for 3 indications.",
+      "source": "opentargets",
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null,
+      "target": "APP",
+      "source_type": "host_drug",
+      "references": {
+        "opentargets_search": "https://platform.opentargets.org/search?q=LECANEMAB&page=1&entities=drug",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=LECANEMAB",
+        "pubchem_search": "https://pubchem.ncbi.nlm.nih.gov/#query=LECANEMAB"
+      }
+    }
+  ],
+  "vaccines": [
+    {
+      "drug": "AV-1980R 20 ΜG",
+      "drug_type": "biological",
+      "category": "vaccines",
+      "description": "MultiTEP-based investigational tau vaccine formulated with the adjuvant. The vaccine is designed to elicit anti-tau antibodies in participants with preclinical Alzheimer's disease.",
+      "phase": 1,
+      "smiles": null,
+      "source": "clinicaltrials.gov",
+      "source_type": "clinical_trial",
+      "trial_status": "NOT_YET_RECRUITING",
+      "references": {
+        "nct_id": "NCT07158905",
+        "clinicaltrials_url": "https://clinicaltrials.gov/study/NCT07158905",
+        "trial_title": "AV-1980R (Tau Vaccine) in Preclinical Alzheimer's Disease (TAURUS-1980)",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=AV-1980R+20+ΜG",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=AV-1980R+20+ΜG"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    },
+    {
+      "drug": "AV-1980R 60 ΜG",
+      "drug_type": "biological",
+      "category": "vaccines",
+      "description": "MultiTEP-based tau vaccine formulated with the adjuvant, 60 µg per dose; intramuscular injections at Weeks 0, 4, 12, and 36; secondary-prevention immunotherapy in preclinical AD.",
+      "phase": 1,
+      "smiles": null,
+      "source": "clinicaltrials.gov",
+      "source_type": "clinical_trial",
+      "trial_status": "NOT_YET_RECRUITING",
+      "references": {
+        "nct_id": "NCT07158905",
+        "clinicaltrials_url": "https://clinicaltrials.gov/study/NCT07158905",
+        "trial_title": "AV-1980R (Tau Vaccine) in Preclinical Alzheimer's Disease (TAURUS-1980)",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=AV-1980R+60+ΜG",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=AV-1980R+60+ΜG"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    },
+    {
+      "drug": "AV-1980R 180 ΜG",
+      "drug_type": "biological",
+      "category": "vaccines",
+      "description": "MultiTEP-based tau vaccine formulated with the adjuvant, 180 µg per dose; intramuscular injections at Weeks 0, 4, 12, and 36; secondary-prevention immunotherapy in preclinical AD.",
+      "phase": 1,
+      "smiles": null,
+      "source": "clinicaltrials.gov",
+      "source_type": "clinical_trial",
+      "trial_status": "NOT_YET_RECRUITING",
+      "references": {
+        "nct_id": "NCT07158905",
+        "clinicaltrials_url": "https://clinicaltrials.gov/study/NCT07158905",
+        "trial_title": "AV-1980R (Tau Vaccine) in Preclinical Alzheimer's Disease (TAURUS-1980)",
+        "chembl_search": "https://www.ebi.ac.uk/chembl/g/#search_results/all/query=AV-1980R+180+ΜG",
+        "drugbank_search": "https://go.drugbank.com/unearth/q?query=AV-1980R+180+ΜG"
+      },
+      "lipinski": null,
+      "admet": null,
+      "toxicity": null
+    }
+  ]
+}
